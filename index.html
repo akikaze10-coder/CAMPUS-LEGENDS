@@ -2468,7 +2468,7 @@ const CL696_NEW=c=>!!c&&c.id.startsWith('x696_');
 const CL698_NEW=c=>!!c&&c.id.startsWith('x698_');
 
 window.addEventListener('click',e=>{if(typeof cl689Click==='function')cl689Click(e)},true);
-const VERSION='0.865.0', KEY='campus_legends_v046_save', OLD_KEY='campus_legends_v045_save', LEGACY_KEY='campus_legends_v06_save', LEGACY1_KEY='campus_legends_v05_save';
+const VERSION='0.866.0', KEY='campus_legends_v046_save', OLD_KEY='campus_legends_v045_save', LEGACY_KEY='campus_legends_v06_save', LEGACY1_KEY='campus_legends_v05_save';
 function cl697SelectionPool(pref){return UNIVERSITY_CARDS.filter(c=>c.prefecture===pref&&c.championshipEligible===true)}
 const CARD_BY_ID=Object.assign(Object.create(null),Object.fromEntries(UNIVERSITY_CARDS.map(c=>[c.id,c])));
 const RARITIES=['N','R','SR','SSR','UR','LEGEND'];
@@ -24705,52 +24705,102 @@ const quick=quickSkillModal;quickSkillModal=function(card){const h=quick.apply(t
 const menu=cl158Page;cl158Page=function(){const h=menu.apply(this,arguments);if(cl158View!=='menu'||!s.story574?.tested?.includes(2))return h;const t=document.createElement('template');t.innerHTML=h;const ep=t.content.querySelector('article[data-episode="4"]:not(.cl565-upcoming)');if(!ep||ep.hidden||ep.inert)return h;const b=document.createElement('button');b.type='button';b.className='btn quiet cl864-hublink';b.dataset.cl864Open='1';b.innerHTML='<span>CARD FILE</span> ／ 久瀬大学 文学部 ›';ep.append(b);return t.innerHTML};
 window.addEventListener('click',e=>{const b=e.target.closest?.('[data-cl864-open]');if(!b||screen!=='story'||cl158View!=='menu'||!s.story574?.tested?.includes(2))return;e.preventDefault();e.stopImmediatePropagation();openFile(b,4)},true);
 })();</script>
-<style id="cl865-story-hand-fit">
-/* One story battle layout, with an in-flow fallback instead of a fixed overlay. */
-@media(orientation:portrait){
-#app:has(.battle-screen.cl858.cl859.cl777-storyboard){height:auto!important;max-height:none!important;overflow:visible!important;padding-bottom:env(safe-area-inset-bottom,0px)!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;gap:2px!important;--cl859-slot:clamp(68px,calc((100dvh - 572px)/4),82px);--cl859-header:34px;padding-block:3px 5px!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.battleTop{height:auto!important;min-height:36px!important;max-height:none!important;flex:0 0 auto!important;padding-block:3px!important;margin:0!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.opponentline{height:auto!important;min-height:44px!important;max-height:none!important;flex:0 0 auto!important;margin:0!important;padding:2px 4px!important;overflow:visible!important;gap:3px!important;align-items:center!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.opponentline>span:first-child{line-height:1.05!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard .cl176-score{margin-top:1px!important;gap:2px!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard .cl176-score i{height:13px!important;width:17px!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard .opponentline .battle-actions button{min-height:40px!important;height:40px!important;padding-block:2px!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.v35-combo-status{height:auto!important;min-height:28px!important;max-height:none!important;flex:0 0 auto!important;overflow:visible!important;margin:0!important;padding:2px 5px!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.cl178-command{height:auto!important;min-height:0!important;max-height:none!important;flex:0 0 auto!important;overflow:visible!important;margin:0!important;padding:2px 5px!important;gap:0!important;justify-content:center!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard .cl231-command-row{gap:4px!important;align-items:center!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard .cl231-command-row button{min-height:32px!important;padding-block:2px!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard .cl180-phasebar{margin-bottom:1px!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard .cl180-phasebar span{padding-block:1px!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard .cl186-turntrack{margin-block:0!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.cl178-command:has(>.cl180-phasebar):has(>.cl186-turntrack){display:grid!important;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);column-gap:5px!important;align-items:center!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.cl178-command:has(>.cl180-phasebar):has(>.cl186-turntrack)>.cl180-phasebar{grid-column:1;grid-row:1;margin:0!important;min-width:0}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.cl178-command:has(>.cl180-phasebar):has(>.cl186-turntrack)>.cl186-turntrack{grid-column:2;grid-row:1;margin:0!important;min-width:0}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.cl178-command:has(>.cl180-phasebar):has(>.cl186-turntrack)>:not(.cl180-phasebar):not(.cl186-turntrack){grid-column:1/-1}
-#app .battle-screen.cl858.cl859.cl777-storyboard .cl180-phasebar span{font-size:10px!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.opponentline{background:#202b40!important;color:#eef3ff!important;border-color:#65768d!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard .opponentline :is(.cl176-rivalname,.v41-turn-status,.cl176-score b){color:#e0e8f7!important}
-
-#app .battle-screen.cl858.cl859.cl777-storyboard>.arena{height:auto!important;min-height:0!important;max-height:none!important;flex:0 0 auto!important;grid-template-rows:auto!important;gap:3px!important;margin:1px 2px 3px 0!important;padding:3px!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.arena>.lane{height:auto!important;min-height:0!important;max-height:none!important;display:grid!important;grid-template-rows:var(--cl859-header) 13px calc(2 * var(--cl859-slot) + 4px) 35px calc(2 * var(--cl859-slot) + 4px) 13px!important;gap:1px!important;overflow:visible!important;align-content:start!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.arena>.lane>.laneHdr{height:var(--cl859-header)!important;min-height:var(--cl859-header)!important;max-height:var(--cl859-header)!important;padding-block:1px!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.arena>.lane>.sideLabel{height:13px!important;min-height:13px!important;max-height:13px!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.arena>.lane>.slotgroup{height:100%!important;min-height:0!important;max-height:none!important;grid-template-rows:repeat(2,var(--cl859-slot))!important;gap:2px!important;padding:1px!important;overflow:visible!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.arena>.lane>.slotgroup>.slot{height:var(--cl859-slot)!important;min-height:var(--cl859-slot)!important;max-height:var(--cl859-slot)!important;overflow:visible!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.arena>.lane>.laneScore{height:35px!important;min-height:35px!important;max-height:35px!important;grid-template-rows:20px 10px!important;padding-block:1px!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.arena>.lane>.v42-lanefoot{display:none!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.arena:has(.v42-lanefoot>:not(span:first-child:not([class])))>.lane{grid-template-rows:var(--cl859-header) 13px calc(2 * var(--cl859-slot) + 4px) 35px calc(2 * var(--cl859-slot) + 4px) 13px 24px!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.arena:has(.v42-lanefoot>:not(span:first-child:not([class]))) .v42-lanefoot{display:flex!important;height:24px!important;min-height:24px!important;max-height:24px!important;overflow:visible!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.handTitle{margin:0!important;min-height:18px!important;height:auto!important;flex:0 0 auto!important;padding-block:0!important}
-#app .battle-screen.cl858.cl859.cl777-storyboard>.hand{height:auto!important;min-height:0!important;max-height:none!important;flex:0 0 auto!important;margin:0!important;overflow:visible!important}
-#app:has(.battle-screen.cl858.cl859.cl777-storyboard) .cl192-jump:not([hidden]){position:relative!important;inset:auto!important;z-index:1!important;margin:3px 6px!important;padding:3px 4px!important;box-shadow:none!important;border:1px solid #53617a;border-radius:3px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px}
-#app:has(.battle-screen.cl858.cl859.cl777-storyboard) .cl192-jump button{min-height:34px!important}
-}
-@media(orientation:portrait) and (max-height:820px){
-#app .battle-screen.cl858.cl859.cl777-storyboard{--cl859-slot:66px}
-#app .battle-screen.cl858.cl859.cl777-storyboard .hand .handbtn{height:150px!important;min-height:150px!important}
-}
-</style><script id="cl865-story-jump-flow">
+<script id="cl865-story-jump-flow">
 (()=>{const old=battlePage;battlePage=function(){const h=old.apply(this,arguments);if(s.battle?.mode!=='story'||s.battle.over)return h;const t=document.createElement('template');t.innerHTML=h;const root=t.content.querySelector('.battle-screen.cl858.cl859.cl777-storyboard'),jump=t.content.querySelector('.cl192-jump'),hand=root?.querySelector('.hand');if(root&&jump&&hand){hand.after(jump);}return t.innerHTML;};})();
 </script>
+<style id="cl866-common-battle-geometry">
+/* One story battle layout, with an in-flow fallback instead of a fixed overlay. */
+
+#app:has(.battle-screen.cl858.cl859.cl866-layout){height:auto!important;max-height:none!important;overflow:visible!important;padding-bottom:env(safe-area-inset-bottom,0px)!important}
+#app .battle-screen.cl858.cl859.cl866-layout{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;gap:2px!important;--cl859-slot:76px;--cl859-header:34px;padding-block:3px 5px!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.battleTop{height:auto!important;min-height:36px!important;max-height:none!important;flex:0 0 auto!important;padding-block:3px!important;margin:0!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.opponentline{height:auto!important;min-height:44px!important;max-height:none!important;flex:0 0 auto!important;margin:0!important;padding:2px 4px!important;overflow:visible!important;gap:3px!important;align-items:center!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.opponentline>span:first-child{line-height:1.05!important}
+#app .battle-screen.cl858.cl859.cl866-layout .cl176-score{margin-top:1px!important;gap:2px!important}
+#app .battle-screen.cl858.cl859.cl866-layout .cl176-score i{height:13px!important;width:17px!important}
+#app .battle-screen.cl858.cl859.cl866-layout .opponentline .battle-actions button{min-height:40px!important;height:40px!important;padding-block:2px!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.v35-combo-status{height:auto!important;min-height:28px!important;max-height:none!important;flex:0 0 auto!important;overflow:visible!important;margin:0!important;padding:2px 5px!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.cl178-command{height:auto!important;min-height:0!important;max-height:none!important;flex:0 0 auto!important;overflow:visible!important;margin:0!important;padding:2px 5px!important;gap:0!important;justify-content:center!important}
+#app .battle-screen.cl858.cl859.cl866-layout .cl231-command-row{gap:4px!important;align-items:center!important}
+#app .battle-screen.cl858.cl859.cl866-layout .cl231-command-row button{min-height:32px!important;padding-block:2px!important}
+#app .battle-screen.cl858.cl859.cl866-layout .cl180-phasebar{margin-bottom:1px!important}
+#app .battle-screen.cl858.cl859.cl866-layout .cl180-phasebar span{padding-block:1px!important}
+#app .battle-screen.cl858.cl859.cl866-layout .cl186-turntrack{margin-block:0!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.cl178-command:has(>.cl180-phasebar):has(>.cl186-turntrack){display:grid!important;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);column-gap:5px!important;align-items:center!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.cl178-command:has(>.cl180-phasebar):has(>.cl186-turntrack)>.cl180-phasebar{grid-column:1;grid-row:1;margin:0!important;min-width:0}
+#app .battle-screen.cl858.cl859.cl866-layout>.cl178-command:has(>.cl180-phasebar):has(>.cl186-turntrack)>.cl186-turntrack{grid-column:2;grid-row:1;margin:0!important;min-width:0}
+#app .battle-screen.cl858.cl859.cl866-layout>.cl178-command:has(>.cl180-phasebar):has(>.cl186-turntrack)>:not(.cl180-phasebar):not(.cl186-turntrack){grid-column:1/-1}
+#app .battle-screen.cl858.cl859.cl866-layout .cl180-phasebar span{font-size:10px!important}
+#app .battle-screen.cl858.cl859.cl866-layout.cl777-storyboard>.opponentline{background:#202b40!important;color:#eef3ff!important;border-color:#65768d!important}
+#app .battle-screen.cl858.cl859.cl866-layout.cl777-storyboard .opponentline :is(.cl176-rivalname,.v41-turn-status,.cl176-score b){color:#e0e8f7!important}
+
+#app .battle-screen.cl858.cl859.cl866-layout>.arena{height:auto!important;min-height:0!important;max-height:none!important;flex:0 0 auto!important;grid-template-rows:auto!important;gap:3px!important;margin:1px 2px 3px 0!important;padding:3px!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.arena>.lane{height:auto!important;min-height:0!important;max-height:none!important;display:grid!important;grid-template-rows:var(--cl859-header) 13px calc(2 * var(--cl859-slot) + 4px) 35px calc(2 * var(--cl859-slot) + 4px) 13px 19px!important;gap:1px!important;overflow:visible!important;align-content:start!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.arena>.lane>.laneHdr{height:var(--cl859-header)!important;min-height:var(--cl859-header)!important;max-height:var(--cl859-header)!important;padding-block:1px!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.arena>.lane>.sideLabel{height:13px!important;min-height:13px!important;max-height:13px!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.arena>.lane>.slotgroup{height:100%!important;min-height:0!important;max-height:none!important;grid-template-rows:repeat(2,var(--cl859-slot))!important;gap:2px!important;padding:1px!important;overflow:visible!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.arena>.lane>.slotgroup>.slot{height:var(--cl859-slot)!important;min-height:var(--cl859-slot)!important;max-height:var(--cl859-slot)!important;overflow:visible!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.arena>.lane>.laneScore{height:35px!important;min-height:35px!important;max-height:35px!important;grid-template-rows:20px 10px!important;padding-block:1px!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.arena>.lane>.v42-lanefoot{grid-row:7;display:flex!important;height:19px!important;min-height:19px!important;max-height:19px!important;align-items:center!important;justify-content:center!important;position:relative!important;padding:0!important;margin:0!important;overflow:visible!important;box-sizing:border-box!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.arena:has(.v42-lanefoot>:not(span:first-child:not([class])))>.lane{grid-template-rows:var(--cl859-header) 13px calc(2 * var(--cl859-slot) + 4px) 35px calc(2 * var(--cl859-slot) + 4px) 13px 19px!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.arena:has(.v42-lanefoot>:not(span:first-child:not([class]))) .v42-lanefoot{display:flex!important;height:19px!important;min-height:19px!important;max-height:19px!important;overflow:visible!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.handTitle{margin:0!important;min-height:18px!important;height:auto!important;flex:0 0 auto!important;padding-block:0!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.hand{height:auto!important;min-height:0!important;max-height:none!important;flex:0 0 auto!important;margin:0!important;overflow:visible!important}
+#app:has(.battle-screen.cl858.cl859.cl866-layout) .cl192-jump:not([hidden]){position:relative!important;inset:auto!important;z-index:1!important;margin:3px 6px!important;padding:3px 4px!important;box-shadow:none!important;border:1px solid #53617a;border-radius:3px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px}
+#app:has(.battle-screen.cl858.cl859.cl866-layout) .cl192-jump button{min-height:34px!important}
+
+@media(orientation:portrait) and (max-height:820px){
+#app .battle-screen.cl858.cl859.cl866-layout{--cl859-slot:76px}
+#app .battle-screen.cl858.cl859.cl866-layout .hand .handbtn{height:150px!important;min-height:150px!important}
+}
+
+#app .battle-screen.cl858.cl859.cl866-layout>.arena>.lane>.v42-lanefoot:has(>span:first-child:not([class]):last-child){background:transparent!important;border:0!important;box-shadow:none!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.arena>.lane>.v42-lanefoot>.cl767-placement-label{position:static!important;margin:0!important;padding:1px 3px!important;font-size:10px!important;line-height:1.2!important;white-space:nowrap!important;transform:none!important}
+#app:has(.battle-screen.cl866-layout)>.topbar{position:relative!important;min-height:32px!important;height:auto!important;padding-block:3px!important;margin-bottom:0!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.battleTop{min-height:32px!important;padding-block:2px!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.opponentline{min-height:38px!important}
+#app .battle-screen.cl858.cl859.cl866-layout .opponentline .battle-actions button{min-height:36px!important;height:36px!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.v35-combo-status{min-height:24px!important}
+#app .battle-screen.cl866-layout>.battleHint{margin:3px 0!important;padding:5px 7px!important}
+#app .battle-screen.cl866-layout>.cl814-watchdetail{margin:3px 0!important}
+#app .battle-screen.cl866-layout.cl814-watch>.cl707-matchhead{min-height:40px!important;padding-block:2px!important;margin-block:1px!important}
+#app .battle-screen.cl866-layout.cl814-watch>.cl810-liveboard{padding-block:3px!important;margin-block:1px!important}
+#app .battle-screen.cl866-layout.cl814-watch>.cl808-liveboost{margin-block:1px!important;padding-block:2px!important}
+#app .battle-screen.cl858.cl859.cl866-layout .handTitle{margin:0!important;min-height:18px!important;height:auto!important}
+#app .battle-screen.cl858.cl859.cl866-layout .hand{height:auto!important;min-height:0!important;max-height:none!important;flex:0 0 auto!important;margin:0!important;overflow:visible!important}
+</style><script>(()=>{const old=battlePage;battlePage=function(){const h=old.apply(this,arguments);if(!s.battle||s.battle.over)return h;return h.replace(/class="([^"<>]*\bbattle-screen\b[^"<>]*\bcl858\b[^"<>]*)"/,'class="$1 cl866-layout"');};})();</script>
+<style id="cl866-flow-refinement">
+/* Preview is an adjacent strip, not part of board geometry. */
+#app .battle-screen.cl858.cl859.cl866-layout>.arena>.lane,#app .battle-screen.cl858.cl859.cl866-layout>.arena:has(.v42-lanefoot>:not(span:first-child:not([class])))>.lane{position:relative!important;grid-template-rows:var(--cl859-header) 13px calc(2 * var(--cl859-slot) + 4px) 35px calc(2 * var(--cl859-slot) + 4px) 13px!important;}
+#app .battle-screen.cl858.cl859.cl866-layout>.arena>.lane>.v42-lanefoot,#app .battle-screen.cl858.cl859.cl866-layout>.arena:has(.v42-lanefoot>:not(span:first-child:not([class])))>.lane>.v42-lanefoot{position:absolute!important;top:calc(100% + 3px)!important;bottom:auto!important;left:0!important;right:0!important;display:none!important;height:19px!important;min-height:19px!important;max-height:19px!important;}
+#app .battle-screen.cl858.cl859.cl866-layout>.arena:has(.v42-lanefoot>:not(span:first-child:not([class])))>.lane>.v42-lanefoot:has(>:not(span:first-child:not([class]))){display:flex!important;}
+#app .battle-screen.cl858.cl859.cl866-layout>.arena:has(.v42-lanefoot>:not(span:first-child:not([class]))){margin-bottom:24px!important;}
+/* A single command card: prompt and secondary line at left, rule button at right. */
+#app .battle-screen.cl858.cl859.cl866-layout>.cl178-command:has(>.cl231-command-row){display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;gap:0 4px!important;align-items:center!important;}
+#app .battle-screen.cl858.cl859.cl866-layout>.cl178-command:has(>.cl231-command-row)>.cl231-command-row{display:contents!important;}
+#app .battle-screen.cl858.cl859.cl866-layout>.cl178-command:has(>.cl231-command-row) .cl178-command-step{grid-column:1;grid-row:2;align-self:end;min-width:0;}
+#app .battle-screen.cl858.cl859.cl866-layout>.cl178-command:has(>.cl231-command-row)>small{grid-column:1;grid-row:3;align-self:start;line-height:1.2!important;white-space:normal!important;overflow:visible!important;}
+#app .battle-screen.cl858.cl859.cl866-layout>.cl178-command:has(>.cl231-command-row) .cl231-command-row>button{grid-column:2;grid-row:2/4;min-height:36px!important;align-self:center;}
+#app .battle-screen.cl858.cl859.cl866-layout>.cl178-command:has(>.cl180-phasebar):has(>.cl186-turntrack)>.cl180-phasebar{grid-column:1;grid-row:1;}
+#app .battle-screen.cl858.cl859.cl866-layout>.cl178-command:has(>.cl180-phasebar):has(>.cl186-turntrack)>.cl186-turntrack{grid-column:2;grid-row:1;min-width:100px;}
+#app .battle-screen.cl858.cl859.cl866-layout>.cl178-command:has(>.cl180-phasebar):has(>.cl186-turntrack)>small{grid-column:1;grid-row:3;}
+#app .battle-screen.cl858.cl859.cl866-layout>.cl178-command:has(>.cl180-phasebar):has(>.cl186-turntrack)>.cl231-command-row{display:contents!important;}
+#app .battle-screen.cl858.cl859.cl866-layout>.cl178-command .cl180-phasebar{min-width:0;}
+#app .battle-screen.cl858.cl859.cl866-layout>.cl178-command .cl180-phasebar span{white-space:nowrap!important;}
+#app .battle-screen.cl858.cl859.cl866-layout>.arena{margin-top:0!important;}
+#app .battle-screen.cl858.cl859.cl866-layout>.handTitle{min-height:16px!important;padding-block:0!important;}
+#app .battle-screen.cl858.cl859.cl866-layout.cl814-watch>.cl810-liveboard{margin:3px 0!important;}
+/* Keep short viewport scrolling available; do not crop to the viewport. */
+html:has(.battle-screen.cl866-layout),body:has(.battle-screen.cl866-layout){height:auto!important;max-height:none!important;overflow-y:auto!important;}
+</style><script id="cl866-watch-flow">(()=>{const old=battlePage;battlePage=function(){const h=old.apply(this,arguments);if(s.battle?.mode!=='championship'||s.battle.over)return h;const t=document.createElement('template');t.innerHTML=h;const root=t.content.querySelector('.cl866-layout.cl814-watch'),a=root?.querySelector('.arena'),live=root?.querySelector('.cl810-liveboard');if(a&&live)a.after(live);return t.innerHTML;};})();</script>
+<style id="cl866-short-hud">
+@media(orientation:portrait) and (max-height:820px){
+#app:has(.battle-screen.cl866-layout)>.topbar{padding-block:max(0px,env(safe-area-inset-top,0px)) 0!important;min-height:34px!important}
+#app:has(.battle-screen.cl866-layout)>.topbar .mark small{display:none!important}
+#app .battle-screen.cl858.cl859.cl866-layout{gap:0!important;padding-block:1px 5px!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.battleTop{padding-block:1px!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.arena{margin-bottom:1px!important}
+#app .battle-screen.cl858.cl859.cl866-layout>.arena:has(.v42-lanefoot>:not(span:first-child:not([class]))){margin-bottom:24px!important}
+}
+</style>
 </body></html>
