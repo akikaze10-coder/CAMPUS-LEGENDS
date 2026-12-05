@@ -2468,7 +2468,7 @@ const CL696_NEW=c=>!!c&&c.id.startsWith('x696_');
 const CL698_NEW=c=>!!c&&c.id.startsWith('x698_');
 
 window.addEventListener('click',e=>{if(typeof cl689Click==='function')cl689Click(e)},true);
-const VERSION='0.861.0', KEY='campus_legends_v046_save', OLD_KEY='campus_legends_v045_save', LEGACY_KEY='campus_legends_v06_save', LEGACY1_KEY='campus_legends_v05_save';
+const VERSION='0.862.0', KEY='campus_legends_v046_save', OLD_KEY='campus_legends_v045_save', LEGACY_KEY='campus_legends_v06_save', LEGACY1_KEY='campus_legends_v05_save';
 function cl697SelectionPool(pref){return UNIVERSITY_CARDS.filter(c=>c.prefecture===pref&&c.championshipEligible===true)}
 const CARD_BY_ID=Object.assign(Object.create(null),Object.fromEntries(UNIVERSITY_CARDS.map(c=>[c.id,c])));
 const RARITIES=['N','R','SR','SSR','UR','LEGEND'];
@@ -24643,4 +24643,29 @@ d.addEventListener('close',()=>{if(sheet===d)sheet=null;d.remove();if(launcher.i
 window.addEventListener('click',e=>{const b=e.target.closest?.('[data-cl861-open]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();open(b);},true);
 })();
 </script>
+
+<style id="cl862-star-visibility">
+/* v0.862 — remove the pale frame around rarity stars and improve legibility. */
+html body .ucard.cl-card .cl-head .cl-stars,
+#app .battle-screen.cl858.cl859 .hand .ucard.cl-card .cl-head .cl-stars,
+#app .modal .bigcard .ucard.cl-card .cl-head .cl-stars{
+  background:transparent!important;
+  border:none!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  padding:0!important;
+  font-weight:900!important;
+  letter-spacing:-.14em!important;
+  color:var(--starInk,#6f5622)!important;
+  text-shadow:0 1px 0 rgba(255,255,255,.42),0 0 5px rgba(0,0,0,.10)!important;
+}
+html body .ucard.cl-card.n .cl-head .cl-stars{--starInk:#4f5968}
+html body .ucard.cl-card.r .cl-head .cl-stars{--starInk:#0e7a70}
+html body .ucard.cl-card.sr .cl-head .cl-stars{--starInk:#355fa3}
+html body .ucard.cl-card.ssr .cl-head .cl-stars{--starInk:#b13b7f}
+html body .ucard.cl-card.ur .cl-head .cl-stars{--starInk:#8d560d;text-shadow:0 1px 0 rgba(255,255,255,.48),0 0 7px rgba(255,185,89,.16)!important}
+html body .ucard.cl-card.legend .cl-head .cl-stars{--starInk:#861f2c;text-shadow:0 1px 0 rgba(255,255,255,.52),0 0 8px rgba(255,113,127,.18)!important}
+#app .battle-screen.cl858.cl859 .hand .ucard.cl-card .cl-head .cl-stars{font-size:7px!important}
+@media(max-width:350px){#app .battle-screen.cl858.cl859 .hand .ucard.cl-card .cl-head .cl-stars{font-size:6px!important}}
+</style>
 </body></html>
