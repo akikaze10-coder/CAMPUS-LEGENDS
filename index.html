@@ -2468,7 +2468,7 @@ const CL696_NEW=c=>!!c&&c.id.startsWith('x696_');
 const CL698_NEW=c=>!!c&&c.id.startsWith('x698_');
 
 window.addEventListener('click',e=>{if(typeof cl689Click==='function')cl689Click(e)},true);
-const VERSION='0.875.0', KEY='campus_legends_v046_save', OLD_KEY='campus_legends_v045_save', LEGACY_KEY='campus_legends_v06_save', LEGACY1_KEY='campus_legends_v05_save';
+const VERSION='0.876.0', KEY='campus_legends_v046_save', OLD_KEY='campus_legends_v045_save', LEGACY_KEY='campus_legends_v06_save', LEGACY1_KEY='campus_legends_v05_save';
 function cl697SelectionPool(pref){return UNIVERSITY_CARDS.filter(c=>c.prefecture===pref&&c.championshipEligible===true)}
 const CARD_BY_ID=Object.assign(Object.create(null),Object.fromEntries(UNIVERSITY_CARDS.map(c=>[c.id,c])));
 const RARITIES=['N','R','SR','SSR','UR','LEGEND'];
@@ -25193,6 +25193,52 @@ const cl875PanelBase=cl70GachaPanel;cl70GachaPanel=function(...args){const html=
  if(note)note.innerHTML=med?`<summary>医学科確定枠・価格・天井について</summary><p>医学科の通常抽選でのレア度別出現比率を基準に、LEGENDを除いて確定枠を抽選します。日替わりピックアップは確定枠の同レア度内で3倍。残り4枚は全国ガチャと同じ通常抽選です。</p><p>医学科の収録は${v36Pool(t).length}種（LEGENDを含む）。LEGENDは確定枠に含まれません。通常のSSR・UR天井を共有し、必要な場合は全国枠の1枚が天井枠になります。医学科確定枠は失われません。価格は2,400Gで固定です。</p>`:`<summary>排出率・価格・天井について</summary><p>レア度を先に抽選し、そのレア度内で対象学部を原則60％で選択。対象がないレア度とLEGENDは全国相当の扱いです。分野は学部名・学科名で分類し、一部重複します。</p><p>対象SSR以上 ${(i.high*100).toFixed(2)}%・対象UR以上 ${(i.top*100).toFixed(2)}%（1枚あたり・確定保証前）。全国180Gを基準に、対象カードの増加分と高レアの集中度で価格を設定。通常天井は共通です。</p>`;
  return tmp.innerHTML;};
 CL763_HELP.pack.sections[0][1]+='\n\n医学科ガチャは2,400G。医学科（理科三類含む）1枚がSR・SSR・URから確定し、残り4枚は全国抽選。LEGENDは通常枠のみです。通常天井が発動しても医学科確定枠は維持されます。通常の学部別ガチャは対象が平均約3枚です。';
+</script>
+
+<style id="cl876-region-episode-layout">
+/* Restore region on every full card. Keep a single compact metadata line, not a taller card. */
+html body #app .ucard.cl-card:not(.mini) .cl-fieldline,html body .ucard.cl-card:not(.mini) .cl-fieldline{display:flex!important;align-items:center!important;justify-content:space-between!important;flex-wrap:nowrap!important;gap:2px!important;min-width:0!important;max-width:100%!important;overflow:visible!important;min-height:0!important;line-height:1.1!important}
+html body #app .ucard.cl-card:not(.mini) .cl-fieldline .cl-fieldpill,html body .ucard.cl-card:not(.mini) .cl-fieldline .cl-fieldpill{display:block!important;flex:0 1 auto!important;min-width:0!important;max-width:none!important;padding:0 1px!important;border:0!important;border-radius:0!important;background:transparent!important;color:#293e53!important;white-space:nowrap!important;font-size:clamp(7px,9cqw,11px)!important;line-height:1.25!important;font-weight:850!important;overflow:hidden!important;text-overflow:ellipsis!important}
+html body #app .ucard.cl-card:not(.mini) .cl-fieldline .cl-regionpill,html body .ucard.cl-card:not(.mini) .cl-fieldline .cl-regionpill{display:block!important;flex:0 0 auto!important;min-width:0!important;max-width:none!important;padding:0 0 0 2px!important;border:0!important;border-left:1px solid #78838c80!important;border-radius:0!important;background:transparent!important;color:#37495e!important;font-size:clamp(7px,9cqw,11px)!important;font-weight:850!important;line-height:1.25!important;white-space:nowrap!important;overflow:visible!important;text-overflow:clip!important}
+/* The smallest four-column/hand cards use a short, readable field name and a full region name. */
+@container (max-width:105px){html body #app .ucard.cl-card:not(.mini) .cl-fieldline :is(.cl-fieldpill,.cl-regionpill),html body .ucard.cl-card:not(.mini) .cl-fieldline :is(.cl-fieldpill,.cl-regionpill){font-size:clamp(6.6px,9cqw,8.5px)!important}.ucard.cl-card .cl876-field-icon{display:none!important}}
+/* A shared cleared-episode tile; existing actions and optional archive content stay intact. */
+html body #app .cl643-hub article.cl876-cleared{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:6px!important;padding:9px!important;min-width:0!important;align-content:start!important}
+html body #app .cl643-hub .cl876-cleared .cl177-ep-title{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,40%)!important;gap:9px!important;align-items:center!important;margin:0!important;min-height:90px!important}
+html body #app .cl643-hub .cl876-cleared .cl177-ep-title:has(img.cl315-image-missing),html body #app .cl643-hub .cl876-cleared .cl177-ep-title:not(:has(img)){grid-template-columns:minmax(0,1fr)!important}
+html body #app .cl643-hub .cl876-cleared .cl177-ep-title>div{min-width:0!important;display:flex;flex-direction:column;gap:5px}
+html body #app .cl643-hub .cl876-cleared .cl177-ep-title img{display:block!important;width:100%!important;height:90px!important;min-width:0!important;max-width:none!important;object-fit:cover!important;filter:brightness(.94) saturate(.87)!important;clip-path:polygon(8% 0,100% 0,100% 89%,92% 100%,0 100%,0 11%);border:1px solid #a47780!important}
+html body #app .cl643-hub .cl876-cleared .cl177-ep-title img.cl315-image-missing{display:none!important}
+html body #app .cl643-hub .cl876-cleared .cl177-ep-head{display:flex!important;flex-wrap:wrap!important;justify-content:flex-start!important;align-items:center!important;gap:4px 8px!important;margin:0!important}
+html body #app .cl643-hub .cl876-cleared .cl177-ep-head>span{font-size:clamp(18px,4.8vw,23px)!important;line-height:1.1!important;font-weight:950!important;letter-spacing:.015em!important;color:#f3b9c1!important}
+html body #app .cl643-hub .cl876-cleared .cl177-ep-head>strong{font-size:9px!important;white-space:nowrap!important;line-height:1.25!important;padding:2px 4px!important}
+html body #app .cl643-hub .cl876-cleared .cl177-ep-title h2{font-size:clamp(21px,5.8vw,27px)!important;line-height:1.16!important;letter-spacing:-.055em!important;margin:0!important;overflow-wrap:anywhere!important;font-weight:950!important;text-align:left!important}
+html body #app .cl643-hub .cl876-cleared .cl643-past-actions{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:5px!important;margin:0!important}
+html body #app .cl643-hub .cl876-cleared .cl643-past-actions:has(>button:only-child){grid-template-columns:minmax(0,1fr)!important}
+html body #app .cl643-hub .cl876-cleared .cl643-past-actions>.btn{min-height:48px!important;padding:5px 6px!important;margin:0!important;font-size:11px!important;line-height:1.3!important}
+html body #app .cl643-hub .cl876-cleared .cl314-ep-tools{margin:0!important;min-width:0!important}
+html body #app .cl643-hub .cl876-cleared .cl314-ep-tools>summary{min-height:40px!important;padding:5px 3px!important}
+html body #app .cl643-hub .cl876-cleared .cl315-detailrow{margin:6px 0!important}
+@media(min-width:500px){html body #app .cl643-hub .cl876-cleared .cl177-ep-title{min-height:112px!important;grid-template-columns:minmax(0,1fr) minmax(0,38%)!important}html body #app .cl643-hub .cl876-cleared .cl177-ep-title img{height:112px!important}html body #app .cl643-hub .cl876-cleared .cl177-ep-title:has(img.cl315-image-missing),html body #app .cl643-hub .cl876-cleared .cl177-ep-title:not(:has(img)){grid-template-columns:minmax(0,1fr)!important}}
+</style>
+<script id="cl876-episode-layout-code">
+(()=>{
+ const cardBase=cardHTML;cardHTML=function(...args){const h=cardBase.apply(this,args);if(typeof h!=='string'||!h.includes('cl-fieldpill'))return h;return h.replace(/(<span class="cl-fieldpill">)([^<\s]+)\s+([^<]+)(<\/span>)/g,(_,a,icon,field,b)=>a+'<span class="cl876-field-icon" aria-hidden="true">'+icon+' </span>'+field+b);};
+ const menuBase=cl158Menu;cl158Menu=function(...args){const h=menuBase.apply(this,args),t=document.createElement('template');t.innerHTML=h;const root=t.content.querySelector('.cl643-hub');if(!root)return h;
+ for(const card of root.querySelectorAll('article[data-episode][data-state="clear"]:not(.cl565-upcoming)')){
+  const title=card.querySelector('.cl177-ep-title'),copy=title?.querySelector(':scope > div'),head=card.querySelector('.cl177-ep-head'),primary=card.querySelector('.cl177-primary');if(!title||!copy||!head||!primary)continue;
+  card.classList.add('cl315-compact','cl876-cleared');card.querySelector('.cl315-focuslabel')?.remove();
+  // Episodes 3+ use the newer hub renderer and did not inherit the legacy fold.
+  let fold=card.querySelector('details.cl314-ep-tools');if(!fold){fold=document.createElement('details');fold.className='cl314-ep-tools';const summary=document.createElement('summary');summary.textContent='エピソード詳細';summary.setAttribute('aria-label','第'+card.dataset.episode+'話の詳細');fold.append(summary);card.append(fold);}
+  const rows=[copy.querySelector('p'),card.querySelector(':scope > .cl177-tags'),card.querySelector(':scope > .cl284-rewardline'),card.querySelector(':scope > .cl177-progress')].filter(Boolean);
+  const grid=fold.querySelector('.cl219-library-grid');for(const row of rows){if(row.matches('.cl284-rewardline')&&CL384_EPISODES.get(Number(card.dataset.episode))?.adapter.state()?.rewarded){row.querySelector('span').textContent='初回報酬・受取済み';row.classList.add('cl315-received');}row.classList.add('cl315-detailrow');if(grid)grid.before(row);else fold.append(row);}
+  if(!grid&&fold.children.length===1){const note=document.createElement('p');note.className='cl315-detailrow';note.textContent='クリア記録から物語を振り返ることができます。';fold.append(note);}
+  const retry=card.querySelector('[data-cl326-replay]');let actions=card.querySelector('.cl643-past-actions');if(!actions){actions=document.createElement('div');actions.className='cl643-past-actions';primary.before(actions);if(retry&&!fold.contains(retry))actions.append(retry);actions.append(primary);}
+  primary.classList.add('cl315-secondary','quiet');primary.classList.remove('gold');
+  copy.prepend(head); // keep the episode-number/status and title beside the image
+ }
+ return t.innerHTML;};
+})();
 </script>
 
 </body></html>
