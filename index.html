@@ -2468,7 +2468,7 @@ const CL696_NEW=c=>!!c&&c.id.startsWith('x696_');
 const CL698_NEW=c=>!!c&&c.id.startsWith('x698_');
 
 window.addEventListener('click',e=>{if(typeof cl689Click==='function')cl689Click(e)},true);
-const VERSION='0.866.0', KEY='campus_legends_v046_save', OLD_KEY='campus_legends_v045_save', LEGACY_KEY='campus_legends_v06_save', LEGACY1_KEY='campus_legends_v05_save';
+const VERSION='0.867.0', KEY='campus_legends_v046_save', OLD_KEY='campus_legends_v045_save', LEGACY_KEY='campus_legends_v06_save', LEGACY1_KEY='campus_legends_v05_save';
 function cl697SelectionPool(pref){return UNIVERSITY_CARDS.filter(c=>c.prefecture===pref&&c.championshipEligible===true)}
 const CARD_BY_ID=Object.assign(Object.create(null),Object.fromEntries(UNIVERSITY_CARDS.map(c=>[c.id,c])));
 const RARITIES=['N','R','SR','SSR','UR','LEGEND'];
@@ -24803,4 +24803,71 @@ html:has(.battle-screen.cl866-layout),body:has(.battle-screen.cl866-layout){heig
 #app .battle-screen.cl858.cl859.cl866-layout>.arena:has(.v42-lanefoot>:not(span:first-child:not([class]))){margin-bottom:24px!important}
 }
 </style>
+<style id="cl867-rare-ink">
+/* Modern editorial jewel tones: keep the geometry and the skill-active yellow. */
+:is(.ucard.cl-card,.cl858-card.cl859-placed).ssr{--paper2:#f8edf1;--print:#833751;--metal:#c47791;--titleInk:#38232f;--headBg:#38232f;--headInk:#f8dce6;--graphic:#c47791;--cut:linear-gradient(137deg,transparent 0 85%,#38232f 85% 88%,var(--graphic) 88% 97%,#fff 97%);--footGraphic:linear-gradient(112deg,var(--paper2) 0 94%,var(--graphic) 94%);--starInk:#87354f}
+:is(.ucard.cl-card,.cl858-card.cl859-placed).ur{--paper2:#f8f2e5;--print:#886027;--metal:#d3ad68;--titleInk:#392d1c;--headBg:#292b36;--headInk:#f5dfad;--graphic:#d3ad68;--cut:linear-gradient(140deg,transparent 0 83%,#292b36 83% 86%,var(--graphic) 86% 96%,#292b36 96% 97%,#fff 97%);--footGraphic:linear-gradient(112deg,var(--paper2) 0 94%,var(--graphic) 94%);--starInk:#79531c}
+html body .ucard.cl-card.ssr .cl-head .cl-stars{--starInk:#87354f;text-shadow:none!important}
+html body .ucard.cl-card.ur .cl-head .cl-stars{--starInk:#79531c;text-shadow:none!important}
+</style>
+<script id="cl867-rewind-current-run">
+/* Archive is entitlement to replay; it is not current-run knowledge. */
+cl649ReadKeys=function(id){const a=cl477StateFor(s,id);return new Set((id===1?a?.seen168:id===2?a?.seen310:id===3?a?.seen410:a?.seen441)||[]);};
+const cl867PersonVisible=cl650PersonVisible;
+cl650PersonVisible=function(p){return !!cl450EpisodeAccess(p.ep)&&((p.ep!==4||cl797Episode4Active())&&cl650State(p.ep)?.cleared===true||cl867PersonVisible(p));};
+const cl867ChoiceEligible=cl456ChoiceEligible;
+cl456ChoiceEligible=function(){const a=s.story410;return !!a&&(a.blocked||cl456Unlocked(a)||a.seen410?.includes('mid:'+CL410_LASTSTOP))&&cl867ChoiceEligible();};
+CL411_CHECKPOINT.eligible=cl456ChoiceEligible;
+const CL867_STEPS=[
+ ['start','ストーリー初期状態','名前入力・第1話の冒頭から'],
+ ['ep1','第1話クリア時','第2話の開始前'],
+ ['ep2','第2話クリア時','第3話の開始前'],
+ ['ep3deck1','第3話・第1戦直前','冬華との初戦・デッキ編成'],
+ ['blocked','第3話・行き詰まり','新選択肢フラグOFF'],
+ ['round2','第3話・第2戦直前','共闘ルート解放済み・デッキ編成'],
+ ['ep3end','第3話・第2戦後','終幕の冒頭・十二枚の照合前'],
+ ['ep3','第3話クリア時','第4話の開始前'],
+ ['ep4deck1','第4話・第1戦直前','怜との検証戦・編成から'],
+ ['ep4blocked','第4話・行き詰まり','第1戦後・新しい証言は未取得'],
+ ['ep4heard','第4話・証言取得後','行き詰まりを解く新ルートを選択可能'],
+ ['ep4deck2','第4話・第2戦直前','澪との検証戦・貸出カードの編成'],
+ ['ep4end','第4話・第2戦後','終幕の冒頭・最終照合前'],
+ ['ep4','第4話クリア時','全4話の完了状態']
+];
+function cl867Reached(){const a=s.story158,b=s.story297,c=s.story410,d=s.story574;let n=0;if(!a?.cleared)return n;n=1;if(!b?.cleared)return n;n=2;if(!c)return n;
+ if(c.phase!=='intro'||c.cleared)n=3;
+ if(c.blocked||cl456Unlocked(c)||c.seen410?.includes('mid:'+CL410_LASTSTOP))n=4;
+ if(cl456Unlocked(c)&&(c.round===2&&['deck','battle','end','complete'].includes(c.phase)||c.seen410?.includes('mid:'+(CL410_DATA.mid.length-1))))n=5;
+ if(c.phase==='end'||c.cleared)n=6;if(!c.cleared)return n;n=7;if(!d||!cl797Episode4Active())return n;
+ if(d.phase!=='intro'||d.cleared)n=8;
+ if(cl797Stopped(d)||d.seen441?.includes('mid:'+CL574_STOP)||d.cleared)n=9;
+ if(cl712RevisitReady())n=10;
+ if(n>=10&&(d.round===2&&['deck','battle','end','complete'].includes(d.phase)||d.seen441?.includes('mid:'+(CL574_DATA.mid.length-1))))n=11;
+ if(d.phase==='end'||d.cleared)n=12;if(d.cleared)n=13;return n;
+}
+cl463Options=function(){const n=cl867Reached();return CL867_STEPS.map(([id,name,desc],i)=>({id,name,desc,ok:i<=n}));};
+function cl867Keys(ep,ph,until=Infinity){return Object.keys(CL384_EPISODES.get(ep).scenes).filter(k=>k.startsWith(ph+':')&&+k.split(':')[1]<=until);}
+function cl867Third(old,n){if(n<3)return null;const a=cl463Third(old,n>=5?'round2':n===4?'blocked':'ep2');a.cl710Toka=true;a.opening483=true;
+ if(n===3)Object.assign(a,{phase:'deck',round:1,step:0,seen410:cl867Keys(3,'intro'),firstResult:'',blocked:false,link:false,link456:false,route457Shown:false,battleDone:[],wins409:[],runWins410:[]});
+ if(n>=6)Object.assign(a,{phase:n===6?'end':'complete',step:0,round:2,cleared:n>=7,battleDone:[1,2],runWins410:[],seen410:[...a.seen410,...(n>=7?cl867Keys(3,'end'):[])]});
+ // Keep earned wins in archive, not as evidence of a future current-run battle.
+ a.wins409=cl409Wins(3,old).filter(r=>a.battleDone?.includes(r));return a;
+}
+function cl867Fourth(old,n){if(n<8)return null;const tested=n>=12?[1,2]:n>=9?[1]:[],found=n>=10,seen=[...cl867Keys(4,'intro'),...(n>=9?cl867Keys(4,'mid',n>=11?Infinity:CL574_STOP):[]),...(n>=13?cl867Keys(4,'end'):[])];
+ return cl574Fresh({opening:true,phase:n===8||n===11?'deck':n<=10?'mid':n===12?'end':'complete',step:n===9||n===10?CL574_STOP:0,round:n===8?1:2,deck:cl574Roster(n===8?1:2).slice(),seen441:seen,tested,observations585:cl585CleanObservations({...cl488History(4).observations585,...old?.observations585},tested),wins409:cl409Wins(4,old).filter(r=>tested.includes(r)),rewarded:old?.rewarded===true||cl488History(4).rewarded,cleared:n===13,found,cl712TestimonyRead:found,route578Shown:n>=11,blocked:n===9||n===10,reclear326:cl326Count(old)});
+}
+cl463Rewind=function(target){const n=CL867_STEPS.findIndex(x=>x[0]===target);if(n<0||!cl463Allowed()||!cl463Options()[n]?.ok)return false;
+ const keys=['story158','story297','story410','story574','battle','cl477Hub','cl488Archive'],prev=Object.fromEntries(keys.map(k=>[k,s[k]]));
+ const archive=cl797Archive4(cl488Capture(s),prev.story574),a=cl463First(prev.story158,n>=1),b=n>=2?cl463Second(prev.story297,true):null,c=cl867Third(prev.story410,n),d=cl867Fourth(prev.story574,n);
+ // Rebuild live facts from the selected milestone. Preserve archive/skip rewards independently.
+ a.seen168=n>=1?[...cl867Keys(1,'intro'),...cl867Keys(1,'mid'),...cl867Keys(1,'end')]:[];a.cl198Profiles=n>=1?['akari','rei']:[];a.cl198Intro=n>=1?3:0;a.cl200Title=n>=1;
+ if(n===0){a.wins409=[];a.cl548ChoiceRead=false;}else {if(n<5&&a.ending==='3')a.ending='0';a.cl548ChoiceRead=n>=5&&prev.story158?.cl548ChoiceRead===true;}
+ if(b){b.seen310=[...cl867Keys(2,'intro'),...cl867Keys(2,'mid'),...cl867Keys(2,'end')];b.profile308=true;b.title309=true;b.read307=cl307Total();b.cl647Choice=n>=10?'new':['0','1'].includes(prev.story297?.cl647Choice)?prev.story297.cl647Choice:'0';}
+ s.cl488Archive=archive;for(const [k,v] of [['story158',a],['story297',b],['story410',c],['story574',d]]){if(v)s[k]=v;else delete s[k];}
+ if(s.battle?.over&&s.battle.mode==='story')s.battle=null;const entered=n>=8?4:n>=3?3:n>=2?2:n>=1?1:0;s.cl477Hub={chart:n>0,seen:Array.from({length:Math.min(4,Math.max(1,n>=7?4:n>=2?3:n>=1?2:1))},(_,i)=>i+1),entered:Array.from({length:entered},(_,i)=>i+1)};
+ // ep2 clear milestone is before ep3, not ep2's first entry. ep1/ep2 previous facts retained.
+ if(!cl189Persist()){for(const [k,v] of Object.entries(prev)){if(v===undefined)delete s[k];else s[k]=v;}alertToast('保存できませんでした。巻き戻しは行っていません');return false;}
+ cl437StopReaders();cl170StopFx();cl407Seen.clear();cl297LastCue='';cl285Draft='';cl581ChoiceCommitted=false;cl646ClearPending();cl646ClearActive();cl649Visit=null;cl646Owner=null;cl647ApplyLines();cl158Go('menu');alertToast('開発者用：進行状態を巻き戻しました');return true;
+};
+</script>
 </body></html>
