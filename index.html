@@ -2468,7 +2468,7 @@ const CL696_NEW=c=>!!c&&c.id.startsWith('x696_');
 const CL698_NEW=c=>!!c&&c.id.startsWith('x698_');
 
 window.addEventListener('click',e=>{if(typeof cl689Click==='function')cl689Click(e)},true);
-const VERSION='0.867.0', KEY='campus_legends_v046_save', OLD_KEY='campus_legends_v045_save', LEGACY_KEY='campus_legends_v06_save', LEGACY1_KEY='campus_legends_v05_save';
+const VERSION='0.868.0', KEY='campus_legends_v046_save', OLD_KEY='campus_legends_v045_save', LEGACY_KEY='campus_legends_v06_save', LEGACY1_KEY='campus_legends_v05_save';
 function cl697SelectionPool(pref){return UNIVERSITY_CARDS.filter(c=>c.prefecture===pref&&c.championshipEligible===true)}
 const CARD_BY_ID=Object.assign(Object.create(null),Object.fromEntries(UNIVERSITY_CARDS.map(c=>[c.id,c])));
 const RARITIES=['N','R','SR','SSR','UR','LEGEND'];
@@ -18632,6 +18632,12 @@ window.addEventListener('toggle',e=>{const n=e.target;if(!n.matches?.('details')
 #app .cl637-stack .cl658-oldfront{position:absolute!important;z-index:2!important;pointer-events:none;box-sizing:border-box;animation:none!important;transform-origin:top left;min-width:0}
 #app .cl637-stack .cl658-impact{position:absolute;z-index:4;pointer-events:none;inset:auto 0 0;height:3px;background:var(--accent);transform-origin:center;box-shadow:0 0 9px var(--accent)}
 #app .cl637-stack .cl658-ranklabel{color:var(--accent);font-weight:900;letter-spacing:.1em}
+#app .cl637-stack.cl658-demoting{clip-path:inset(-24px -14px -14px -14px);overflow:visible}
+#app .cl637-stack.cl658-demoting>.cl637-front{z-index:1;animation:none!important;transform-origin:center bottom}
+#app .cl637-stack .cl658-demotion-old{z-index:4!important}
+#app .cl637-stack .cl658-shatter{position:absolute;inset:0;z-index:5;pointer-events:none;overflow:visible}
+#app .cl637-stack .cl658-shard{position:absolute;display:block;box-sizing:border-box;border:1.5px solid var(--ink);background:linear-gradient(145deg,var(--paper),color-mix(in srgb,var(--accent) 16%,var(--paper)));box-shadow:2px 2px 0 color-mix(in srgb,var(--ink) 22%,transparent)}
+#app .cl637-stack .cl658-shard::after{content:'';position:absolute;inset:7% 9%;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);opacity:.38}
 /* Dossier: rarity is expressed by an editorial rule and a small emblem, never by reducing text contrast. */
 #app .cl657-dossier[data-rarity="N"]{--cl657-accent:#93a4b2}
 #app .cl657-dossier[data-rarity="R"]{--cl657-accent:#77b8d4}
@@ -18642,11 +18648,14 @@ window.addEventListener('toggle',e=>{const n=e.target;if(!n.matches?.('details')
 #app .cl657-hero .cl658-raritymark{position:absolute;right:3px;bottom:6px;width:64px;height:64px;color:var(--cl657-accent);opacity:.24;z-index:-1;pointer-events:none}
 #app .cl657-dossier .cl657-section{border-bottom-color:color-mix(in srgb,var(--cl657-accent) 50%,#34495a)}
 #app .cl657-dossier .cl657-hero .cl657-register{border-bottom-color:color-mix(in srgb,var(--cl657-accent) 65%,#223445)}
-@media(prefers-reduced-motion:reduce){#app .cl637-stack .cl658-oldfront,#app .cl637-stack .cl658-impact{display:none!important}}
+@media(prefers-reduced-motion:reduce){#app .cl637-stack .cl658-oldfront,#app .cl637-stack .cl658-impact,#app .cl637-stack .cl658-shatter{display:none!important}}
 </style><script id="cl658-menu-code">
 /* Promotion is queued only from a successfully completed actual promotion result, not normal rank changes. */
 let cl658Pending=null,cl658ResultSeen=new WeakSet();
-function cl658PromotionCapture(){const b=s?.battle;if(cl658Pending&&(cl658Pending.owner!==s||cl93Tier(s.rank)!==cl93Tier(cl658Pending.to)))cl658Pending=null;if(!b||b.mode!=='promotion'||!b.over||!b.result?.win||!cl93Gates().includes(Number(b.promotionTarget))||s.rank!==Number(b.promotionTarget)||cl658ResultSeen.has(b))return;cl658ResultSeen.add(b);const to=Number(b.promotionTarget);cl658Pending={owner:s,from:to-1,to};}
+function cl658PendingValid(p){return !!(p&&p.owner===s&&cl93Tier(s.rank)===cl93Tier(p.to));}
+function cl658Queue(type,from,to){cl658Pending={owner:s,type,from,to};}
+function cl658PromotionCapture(){const b=s?.battle;if(cl658Pending&&!cl658PendingValid(cl658Pending))cl658Pending=null;if(!b||b.mode!=='promotion'||!b.over||!b.result?.win||!cl93Gates().includes(Number(b.promotionTarget))||s.rank!==Number(b.promotionTarget)||cl658ResultSeen.has(b))return;cl658ResultSeen.add(b);const to=Number(b.promotionTarget);cl658Queue('promotion',to-1,to);}
+function cl658DemotionCapture(){const b=s?.battle,d=b?.cl93Demotion;if(cl658Pending&&!cl658PendingValid(cl658Pending))cl658Pending=null;if(!b||b.mode!=='ranked'||!b.over||!d||cl658ResultSeen.has(b)||s.rank!==Number(d.to))return;cl658ResultSeen.add(b);cl658Queue('demotion',Number(d.from),Number(d.to));}
 function cl658PromotionArrival(root,p){const stack=root.querySelector('.cl637-stack'),front=stack?.querySelector(':scope > .cl637-front'),back=stack?.querySelector(':scope > .cl637-back');if(!front||!back)return;
  front.classList.remove('cl640-rank-arrival');front.querySelector('.cl640-rank-stamp')?.remove();
  const tag=front.querySelector('.cl637-kicker span:first-child');if(tag){tag.classList.add('cl658-ranklabel');tag.textContent='RANK UP / 昇格達成';}
@@ -18664,11 +18673,37 @@ function cl658PromotionArrival(root,p){const stack=root.querySelector('.cl637-st
  impact.style.removeProperty('visibility');cl651Animate(impact,[{opacity:0,scale:'.06 1',offset:0},{opacity:0,scale:'.06 1',offset:landing},{opacity:.85,scale:'1 1',offset:.66},{opacity:0,scale:'1 1',offset:1}],{duration,easing:'linear'});
  if(drop){cl659Landing(drop,stack,p,duration*landing);drop.addEventListener('finish',clean,{once:true});drop.addEventListener('cancel',clean,{once:true});}else clean();
 }
+function cl658DemotionArrival(root,p){const stack=root.querySelector('.cl637-stack'),front=stack?.querySelector(':scope > .cl637-front');if(!front)return;
+ front.classList.remove('cl640-rank-arrival');front.querySelector('.cl640-rank-stamp')?.remove();
+ const tag=front.querySelector('.cl637-kicker span:first-child');if(tag){tag.classList.add('cl658-ranklabel');tag.textContent='LEAGUE DOWN / 降格';}
+ if(!cl652Allowed(root))return;
+ const t=document.createElement('template');t.innerHTML=cl637Stack(p.from,cl93Gates().find(n=>n>p.from)||0,cl576KnownGates());const old=t.content.querySelector('.cl637-front');if(!old)return;
+ for(const a of stack.getAnimations({subtree:true}))a.cancel();
+ const f=front.getBoundingClientRect(),r=stack.getBoundingClientRect();old.classList.add('cl658-oldfront','cl658-demotion-old');old.setAttribute('aria-hidden','true');old.inert=true;old.style.left=(f.left-r.left)+'px';old.style.top=(f.top-r.top)+'px';old.style.width=f.width+'px';old.style.height=f.height+'px';old.style.setProperty('--accent',cl625RankTheme(cl93Tier(p.from)).accent);stack.append(old);stack.classList.add('cl658-demoting');
+ const burst=document.createElement('div');burst.className='cl658-shatter';burst.setAttribute('aria-hidden','true');const pieces=[
+  ['9%','9%','37%','30%','polygon(0 0,100% 0,84% 82%,8% 100%)',-54,-42,-17,0],
+  ['47%','8%','39%','28%','polygon(0 8%,100% 0,92% 100%,13% 86%)',58,-49,19,24],
+  ['18%','34%','28%','22%','polygon(0 0,91% 7%,100% 100%,9% 88%)',-68,-6,-24,28],
+  ['45%','34%','25%','19%','polygon(0 11%,100% 0,78% 100%,5% 84%)',12,44,13,40],
+  ['68%','32%','18%','23%','polygon(0 0,100% 12%,84% 100%,9% 91%)',74,3,23,56],
+  ['14%','59%','33%','24%','polygon(0 0,100% 9%,86% 100%,5% 88%)',-44,56,-13,46],
+  ['51%','57%','34%','25%','polygon(0 12%,100% 0,90% 100%,6% 84%)',48,68,16,65]
+ ];
+ for(const [left,top,width,height,clip,dx,dy,rot,delay] of pieces){const shard=document.createElement('i');shard.className='cl658-shard';shard.style.left=left;shard.style.top=top;shard.style.width=width;shard.style.height=height;shard.style.clipPath=clip;burst.append(shard);shard.dataset.dx=dx;shard.dataset.dy=dy;shard.dataset.rot=rot;shard.dataset.delay=delay;}
+ stack.append(burst);
+ const impact=document.createElement('i');impact.className='cl658-impact';impact.setAttribute('aria-hidden','true');impact.innerHTML='<svg viewBox="0 0 320 20" preserveAspectRatio="none" fill="none" stroke="currentColor"><path d="M0 10H118L136 5H184L202 10H320M22 15H104M214 15H298"/><path d="M150 10L160 1 170 10 160 19Z" fill="currentColor"/></svg>';stack.append(impact);
+ const speed=v42Speed()==='fast'?.65:1,duration=980*speed,landing=.34;let cleaned=false;const clean=()=>{if(cleaned)return;cleaned=true;old.remove();burst.remove();impact.remove();stack.classList.remove('cl658-demoting');};
+ const rise=cl651Animate(front,[{translate:'0 18px',scale:'.88 .9',opacity:.18,offset:0},{translate:'0 18px',scale:'.88 .9',opacity:.18,offset:landing},{translate:'0 -6px',scale:'1.03 .97',opacity:1,offset:.68},{translate:'0 2px',scale:'.995 1.01',opacity:1,offset:.82},{translate:'0 0',scale:'1 1',opacity:1,offset:1}],{duration,easing:'linear'});
+ cl651Animate(old,[{translate:'0 0',scale:'1 1',opacity:1,offset:0},{translate:'0 0',scale:'1.015 .985',opacity:1,offset:.2},{translate:'0 -2px',scale:'1.03 .96',opacity:.94,offset:.34},{translate:'0 8px',scale:'.9 .88',opacity:0,offset:1}],{duration,easing:'linear'});
+ burst.querySelectorAll('.cl658-shard').forEach((shard,i)=>{const dx=Number(shard.dataset.dx||0),dy=Number(shard.dataset.dy||0),rot=Number(shard.dataset.rot||0),delay=Number(shard.dataset.delay||0)*speed;cl651Animate(shard,[{translate:'0 0',rotate:'0deg',opacity:0,offset:0},{translate:'0 0',rotate:'0deg',opacity:1,offset:landing},{translate:`${dx*.86}px ${dy*.86}px`,rotate:`${rot}deg`,opacity:1,offset:.78},{translate:`${dx*1.18}px ${dy*1.18+18}px`,rotate:`${rot*1.35}deg`,opacity:0,offset:1}],{duration:Math.max(180,duration-delay),delay,easing:'cubic-bezier(.18,.72,.22,1)'});});
+ cl651Animate(impact,[{opacity:0,scale:'.08 1',offset:0},{opacity:0,scale:'.08 1',offset:landing},{opacity:.88,scale:'1 1',offset:.48},{opacity:0,scale:'1 1',offset:1}],{duration,easing:'linear'});
+ if(rise){cl659Landing(rise,stack,p,duration*.68);rise.addEventListener('finish',clean,{once:true});rise.addEventListener('cancel',clean,{once:true});}else clean();
+}
 const cl658StartBase=startBattle;startBattle=function(...args){const old=s.battle;const ret=cl658StartBase.apply(this,args);if(s.battle!==old&&s.battle&&!s.battle.over)cl658Pending=null;return ret;};
-const cl658RenderBase=render;render=function(...args){cl658PromotionCapture();const result=cl658RenderBase.apply(this,args);const root=cl652Root();if(cl658Pending&&root?.classList.contains('cl624-league')&&!modal&&!s.battle){const p=cl658Pending;cl658Pending=null;cl658PromotionArrival(root,p);}return result;};
-/* A completed promotion result needs a direct route back to the actual league lobby. */
-const cl658ResultBase=resultPage;resultPage=function(b){const html=cl658ResultBase(b);if(b?.mode!=='promotion'||!b.over||!b.result?.win||s.rank!==Number(b.promotionTarget))return html;const t=document.createElement('template');t.innerHTML=html;const next=t.content.querySelector('.v55-result-actions [data-act="battle-start"]');if(!next)return html;const btn=document.createElement('button');btn.type='button';btn.className='btn gold large full';btn.dataset.cl658LeagueReturn='1';btn.textContent='所属リーグを確認する ›';next.before(btn);next.classList.remove('gold','large');next.classList.add('quiet');return t.innerHTML;};
-window.addEventListener('click',e=>{const btn=e.target.closest?.('[data-cl658-league-return]'),b=s?.battle;if(!btn||!b||b.mode!=='promotion'||!b.over||!b.result?.win||s.rank!==Number(b.promotionTarget))return;e.preventDefault();e.stopImmediatePropagation();cl658PromotionCapture();s.battle=null;save();changeTab('battle');},true);
+const cl658RenderBase=render;render=function(...args){cl658PromotionCapture();cl658DemotionCapture();const result=cl658RenderBase.apply(this,args);const root=cl652Root();if(cl658Pending&&root?.classList.contains('cl624-league')&&!modal&&!s.battle){const p=cl658Pending;cl658Pending=null;(p.type==='demotion'?cl658DemotionArrival:cl658PromotionArrival)(root,p);}return result;};
+/* Completed league changes need a direct route back to the actual league lobby. */
+const cl658ResultBase=resultPage;resultPage=function(b){const html=cl658ResultBase(b),promoted=!!(b?.mode==='promotion'&&b?.over&&b.result?.win&&s.rank===Number(b.promotionTarget)),demoted=!!(b?.mode==='ranked'&&b?.over&&b.cl93Demotion&&s.rank===Number(b.cl93Demotion.to));if(!promoted&&!demoted)return html;const t=document.createElement('template');t.innerHTML=html;const next=t.content.querySelector('.v55-result-actions [data-act="battle-start"]');if(!next)return html;const btn=document.createElement('button');btn.type='button';btn.className='btn gold large full';btn.dataset.cl658LeagueReturn='1';btn.textContent='所属リーグを確認する ›';next.before(btn);next.classList.remove('gold','large');next.classList.add('quiet');return t.innerHTML;};
+window.addEventListener('click',e=>{const btn=e.target.closest?.('[data-cl658-league-return]'),b=s?.battle;if(!btn||!b||!b.over)return;e.preventDefault();e.stopImmediatePropagation();if(b.mode==='promotion'&&b.result?.win&&s.rank===Number(b.promotionTarget))cl658PromotionCapture();else if(b.mode==='ranked'&&b.cl93Demotion&&s.rank===Number(b.cl93Demotion.to))cl658DemotionCapture();else return;s.battle=null;save();changeTab('battle');},true);
 /* Rarity accents are generated from the same dossier renderer and never affect card abilities. */
 const cl658DetailBase=detailModal;detailModal=function(id){const html=cl658DetailBase(id);if(!html.includes('cl657-dossier'))return html;const t=document.createElement('template');t.innerHTML=html;const d=t.content.querySelector('.cl657-dossier'),h=d?.querySelector('.cl657-hero');if(!h)return html;const rank=['N','R','SR','SSR','UR','LEGEND'].indexOf(d.dataset.rarity),art=document.createElement('span');art.className='cl658-raritymark';art.setAttribute('aria-hidden','true');art.innerHTML=cl624Art(Math.max(0,rank));h.append(art);return t.innerHTML;};
 </script><style id="cl659-menu-polish">
