@@ -2468,7 +2468,7 @@ const CL696_NEW=c=>!!c&&c.id.startsWith('x696_');
 const CL698_NEW=c=>!!c&&c.id.startsWith('x698_');
 
 window.addEventListener('click',e=>{if(typeof cl689Click==='function')cl689Click(e)},true);
-const VERSION='0.908.0', KEY='campus_legends_v046_save', OLD_KEY='campus_legends_v045_save', LEGACY_KEY='campus_legends_v06_save', LEGACY1_KEY='campus_legends_v05_save';
+const VERSION='0.909.0', KEY='campus_legends_v046_save', OLD_KEY='campus_legends_v045_save', LEGACY_KEY='campus_legends_v06_save', LEGACY1_KEY='campus_legends_v05_save';
 function cl697SelectionPool(pref){return UNIVERSITY_CARDS.filter(c=>c.prefecture===pref&&c.championshipEligible===true)}
 const CARD_BY_ID=Object.assign(Object.create(null),Object.fromEntries(UNIVERSITY_CARDS.map(c=>[c.id,c])));
 const RARITIES=['N','R','SR','SSR','UR','LEGEND'];
@@ -26494,4 +26494,105 @@ function cl907Return(ep,node,message){if(cl907Returning)return false;const owner
 })();
 </script>
 
+<style id="cl909-black-file-reader">
+/* BLACK FILE / READER EDITION. A shared visual layer only: no story state, geometry,
+   event handlers, image framing or cinematic timing changes. */
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel,
+dialog:is(.cl390-profile,.cl198-intro.cl394-bookend,.cl314-notebook,.cl650-person-archive,.cl166-log,.cl396-replay,.cl442-legacy-replay,.cl411-checkpoint,.cl861-shortcut,.cl167-settings,.cl682-story-utility,.cl643-paper){
+ --bf-ink:#f2eee8;--bf-muted:#c7c0c9;--bf-red:#dc4b5b;--bf-line:#69545e;--bf-panel:#24212a;--bf-deep:#191820;--bf-action:linear-gradient(117deg,#a92e43 0 87%,#d94d60 87%);--bf-surface:linear-gradient(128deg,#2c222d,#201e26 68%);--bf-shell:linear-gradient(155deg,#18131b,#101116 42%,#13131a);--bf-focus:#ffb9c2;
+ color:var(--bf-ink)!important;
+}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel{background:var(--bf-shell)!important;scrollbar-color:#926571 #191820}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel>.cl158-top{background:transparent!important;border:0!important;border-bottom:1px solid #72444f!important;border-radius:0!important;box-shadow:none!important;gap:5px!important;min-width:0}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel .cl166-title{min-width:0!important;flex:1 1 auto!important}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel .cl166-title span{color:#e8aeb9!important;font-weight:800!important;font-size:10px!important;letter-spacing:.045em!important}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel .cl166-title strong{color:#fff4eb!important;font-size:clamp(13px,3.8vw,19px)!important;font-weight:950!important;line-height:1.22!important;letter-spacing:-.035em!important;text-shadow:1px 1px #822e40}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel .cl167-tools{gap:3px!important;flex:none!important}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel>.cl158-top button{min-width:0!important;padding-inline:5px!important;font-size:10px!important;white-space:nowrap!important;flex:none!important}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel>.cl158-top>button{white-space:normal!important;max-width:67px!important}
+/* Scene frame is rectangular; do not tint, mask, move or crop the art. */
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel>.cl158-scene{border-color:#72505d!important;border-radius:2px!important;background:#1a1920!important;box-shadow:0 0 0 1px #111116!important}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel>.cl158-scene[data-cl401-art=missing]{background:radial-gradient(ellipse at 50% 25%,#3c2b36,#211e27 60%,#17161e)!important}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel .cl401-art-note{border-color:#88636d!important;background:#201a23e8!important;color:#e9d9df!important;border-radius:2px!important}
+/* Speaker identification remains independent from the UI action palette. */
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel>.cl158-dialog{background:var(--bf-surface)!important;border:1px solid var(--bf-line)!important;border-left:3px solid var(--cl385-accent,#dc4b5b)!important;border-radius:2px!important;box-shadow:2px 2px 0 #0e0e14!important;color:var(--bf-ink)!important;scrollbar-color:#926571 #211d25}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel>.cl158-dialog>b{align-self:flex-start;max-width:100%;color:var(--cl385-accent,#f3c2c8)!important;background:#15141b!important;border-bottom:1px solid var(--cl385-accent,#dc4b5b);padding:4px 10px 4px 6px!important;font-weight:900!important;line-height:1.2!important;border-radius:0!important;clip-path:polygon(0 0,100% 0,calc(100% - 5px) 100%,0 100%)}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel>.cl158-dialog.cl159-narration{border-left-color:#bd4050!important;background:linear-gradient(132deg,#24212b,#1c1b22)!important}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel>.cl158-dialog.cl159-narration>b{color:#efb7c0!important;border-bottom-color:#bf5363}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel>.cl158-dialog>p{color:#f2eee8!important}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel .cl385-hint{background:#17151de8!important;color:#e9c6cc!important;border-radius:0!important}
+/* Controls: same square, ink-on-paper language as the hub. State semantics are retained. */
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel :is(.cl158-top,.cl166-controls) button:not(:disabled),
+dialog:is(.cl390-profile,.cl394-bookend,.cl314-notebook,.cl650-person-archive,.cl166-log,.cl396-replay,.cl442-legacy-replay,.cl411-checkpoint,.cl167-settings,.cl682-story-utility) :is(footer button,.btn.quiet,[data-close],.cl211-facebtn):not(:disabled){background:linear-gradient(145deg,#302832,#24212a)!important;color:#f1e8e8!important;border:1px solid #80616c!important;border-radius:2px!important;box-shadow:none!important;text-shadow:none!important}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel .cl166-controls .btn.gold:not(:disabled),
+dialog:is(.cl390-profile,.cl394-bookend,.cl314-notebook,.cl650-person-archive,.cl166-log,.cl396-replay,.cl442-legacy-replay,.cl411-checkpoint,.cl167-settings,.cl682-story-utility) :is(.btn.gold,[data-cl394-next],button[type=submit]):not(:disabled){background:var(--bf-action)!important;color:#fff7f6!important;border:1px solid #df6270!important;border-radius:2px!important;box-shadow:2px 2px 0 #0f0e13!important;font-weight:850!important;text-shadow:0 1px #581324!important}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel :is(.cl158-top,.cl166-controls) button:disabled{background:#242129!important;color:#afa6af!important;border:1px dashed #655761!important;border-radius:2px!important;opacity:1!important;box-shadow:none!important}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel :is(.cl158-top,.cl166-controls) button[aria-pressed=true]:not(:disabled){background:#4e2835!important;border-color:#f2a0aa!important;box-shadow:inset 0 -2px #e35d70!important;color:#fff2ed!important}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel :is(button,[role=button]):focus-visible,dialog:is(.cl390-profile,.cl394-bookend,.cl314-notebook,.cl650-person-archive,.cl166-log,.cl396-replay,.cl442-legacy-replay,.cl411-checkpoint,.cl861-shortcut,.cl167-settings,.cl682-story-utility) :is(button,summary,input,select):focus-visible{outline:2px solid #ffb9c2!important;outline-offset:-2px!important}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel>.cl166-progress{color:#d9c6cc!important}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel .cl172-track{background:#322a34!important;border-color:#6d4b58!important;border-radius:1px!important}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel .cl172-track>span.current{outline-color:#d17a8a!important}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel .cl172-track>span em{background:linear-gradient(90deg,#ac3047,#e17a88)!important;border-radius:0!important}
+/* Keep special/new/accepted choices visually distinct. Never override their animation/transform. */
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel :is(.cl158-choices,.cl616-choice-set){border-color:#795560!important}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel .cl616-choice-label{color:#eeb4bf!important}
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel :is(.cl616-normal-choice,.cl158-choices button:not(.cl443-extra):not([data-cl574="choice"]):not([data-cl707-return]):not([data-cl647-revisit]):not([aria-pressed=true]):not([data-cl432-commit])):not(:disabled){background:linear-gradient(125deg,#322932,#23212a)!important;color:#f5e9e9!important;border-color:#8f626d!important;border-radius:2px!important}
+/* Shortcut: original five destinations, identical geometry and confirmation logic. */
+#app .cl166-reader .cl861-shortcut-launch{background:linear-gradient(125deg,#372631,#24212a)!important;border-color:#99616e!important;color:#f2e7e8!important;box-shadow:2px 2px 0 #0e0d13!important}
+#app .cl166-reader .cl861-shortcut-row>small{color:#c9b1ba!important}
+html body dialog.cl861-shortcut{background:#191820!important;border-color:#805963!important;border-top-color:#dc4b5b!important;color:#f2eee8!important}
+dialog.cl861-shortcut .cl861-head{border-bottom-color:#6b4956!important}dialog.cl861-shortcut .cl861-head small{color:#e4aeb8!important}
+dialog.cl861-shortcut :is(.bottomnav,.cl861-confirm){background:#191820!important}
+dialog.cl861-shortcut :is(.bottomnav .navitem,.cl861-close,.cl861-confirm button){background:linear-gradient(135deg,#322832,#25212a)!important;color:#f2eee8!important;border-color:#805963!important;border-radius:2px!important}
+dialog.cl861-shortcut .bottomnav .navico{background:#e9d5d7!important;color:#952e43!important}dialog.cl861-shortcut .bottomnav .navlabel{color:#f2eee8!important}dialog.cl861-shortcut .cl861-note{color:#d2c0c8!important}
+dialog.cl861-shortcut .cl861-confirm button[data-cl861-go]{background:var(--bf-action)!important;color:#fff5f3!important;border-color:#df6270!important}
+/* Utility sheets, intros, profiles, archive: color and edges only. Chart has its own BLACK FILE skin. */
+html body dialog:is(.cl390-profile,.cl394-bookend,.cl314-notebook,.cl650-person-archive,.cl166-log,.cl396-replay,.cl442-legacy-replay,.cl411-checkpoint,.cl167-settings,.cl682-story-utility):not(.cl899-ending):not(.cl906-branch-beat){background:var(--bf-deep)!important;border-color:#805963!important;border-top-color:#dc4b5b!important;border-radius:3px!important;color:var(--bf-ink)!important;scrollbar-color:#986d7b #211d25}
+html body dialog:is(.cl390-profile,.cl394-bookend,.cl314-notebook,.cl650-person-archive,.cl166-log,.cl396-replay,.cl442-legacy-replay,.cl411-checkpoint,.cl167-settings,.cl682-story-utility) :is(header,footer){background:var(--bf-surface)!important;border-color:#694852!important;color:#f3e7e8!important}
+html body dialog:is(.cl390-profile,.cl394-bookend,.cl314-notebook,.cl650-person-archive,.cl166-log,.cl396-replay,.cl442-legacy-replay,.cl411-checkpoint,.cl167-settings,.cl682-story-utility) :is(h2,h3,h4){color:#fff1e9!important}
+html body dialog:is(.cl390-profile,.cl394-bookend,.cl314-notebook,.cl650-person-archive,.cl166-log,.cl396-replay,.cl442-legacy-replay,.cl411-checkpoint,.cl167-settings,.cl682-story-utility) :is(header small,header span,footer span){color:#e9b9c2!important}
+html body dialog:is(.cl390-profile,.cl394-bookend,.cl650-person-archive) .cl198-portrait{background:radial-gradient(ellipse at 50% 30%,#5c3a47,#2d232d 68%)!important;border-color:#98646f!important;border-radius:2px!important}
+html body dialog:is(.cl390-profile,.cl650-person-archive) :is(.cl198-role,.cl650-person-summary){color:#edb8c0!important}
+html body dialog:is(.cl390-profile,.cl650-person-archive,.cl314-notebook,.cl167-settings) :is(.cl710-profile-notice,.cl787-profilecopy,.cl789-reading,.cl787-reading,.cl898-index,.cl209-dossier-card,.cl314-clue,.cl200-facts article,.cl200-cast button,.cl193-bgm-hint,.cl170-audio,.cl650-related,.cl227-memo-card){background:#28232d!important;border-color:#77535f!important;border-radius:2px!important;color:#eee2e4!important}
+html body dialog:is(.cl314-notebook,.cl650-person-archive,.cl167-settings,.cl396-replay,.cl442-legacy-replay) :is(select,input:not([type=checkbox]):not([type=radio]):not([type=range]),textarea){background:#211d26!important;border-color:#805963!important;color:#f4eae8!important;border-radius:2px!important}
+html body dialog:is(.cl167-settings,.cl682-story-utility) :is(input[type=checkbox],input[type=radio],input[type=range]){accent-color:#dc4b5b}
+html body dialog:is(.cl314-notebook,.cl650-person-archive,.cl396-replay,.cl442-legacy-replay) :is(.cl425-viewcopy,.cl205-viewtext,.cl169-replay-card,.cl396-segment,.cl167-logrow,.cl650-entry,.cl712-timeline-label){background:#25212a!important;border-color:#735460!important;color:#f0e2e5!important;border-radius:2px!important}
+html body dialog.cl394-bookend :is(.cl210-worldart,.cl200-preview-art){border-color:#98616e!important;border-radius:2px!important}
+html body dialog.cl394-bookend .cl394-pages i.seen{background:#d9808f!important}
+/* Investigation fields and story records: no changes to form behavior or radio semantics. */
+:is(#app,dialog.cl411-checkpoint) :is(.cl902-condition-row,.cl902-investigation,.cl902-chapter-record){background:linear-gradient(125deg,#30232e,#211e26)!important;border-color:#98616e!important;border-radius:2px!important;color:#f3e8e6!important}
+:is(#app,dialog.cl411-checkpoint) .cl902-options label{background:#302832!important;color:#f2e7e7!important;border-color:#88616c!important;border-radius:2px!important}
+:is(#app,dialog.cl411-checkpoint) .cl902-options label:has(input:checked){background:#532b38!important;border-color:#f1abb4!important;box-shadow:inset 0 0 0 1px #df6270!important}
+:is(#app,dialog.cl411-checkpoint) .cl902-options input{accent-color:#dc4b5b}
+:is(#app,dialog.cl411-checkpoint) :is(.cl902-condition-progress,.cl902-condition-row legend span,.cl902-investigation small,.cl902-chapter-record>small){color:#eab3bc!important}
+/* Preserve the special gold acquisition/route/final battle effects; only their resting frames change. */
+:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel :is(.cl892-panel,.cl897-question){background:linear-gradient(130deg,#30252fef,#201e28f2)!important;border-color:#a9757d!important;border-radius:2px!important;color:#f5e9e3!important}
+@media(max-width:340px){:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel>.cl158-top{flex-wrap:nowrap!important;gap:3px!important}:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel>.cl158-top button{padding-inline:4px!important;font-size:10px!important}:is(#app,#cl455-reader-host) .cl166-reader.cl158-novel>.cl158-top>button{max-width:52px!important}}
+/* Actual archive tabs/log/gallery share the same paper, while source/fact colors remain semantic. */
+html body dialog:is(.cl676-storyarchive,.cl235-archive){--bf-ink:#f2eee8;--bf-action:linear-gradient(117deg,#a92e43 0 87%,#d94d60 87%);--cl670-archive-accent:#e6a5af;--cl670-archive-edge:#805963;background:#191820!important;color:#f2eee8!important;border-color:#805963!important;border-radius:3px!important}
+html body dialog.cl235-archive>.cl235-nav{background:#221e27!important;border-color:#78505c!important}
+html body dialog.cl235-archive>.cl235-nav>button,html body dialog.cl676-storyarchive :is(button,select){background:#302832!important;color:#f1e8e8!important;border-color:#80616c!important;border-radius:2px!important;box-shadow:none!important}
+html body dialog:is(.cl235-archive,.cl676-storyarchive) :is(button[aria-pressed=true],button[aria-current=page],button[aria-selected=true],button.active){background:#542b38!important;color:#fff2ed!important;border-color:#ec9aa7!important;box-shadow:inset 0 -2px #e35d70!important}
+html body dialog.cl676-storyarchive>header{background:linear-gradient(117deg,#2e222d 0 78%,#542b38 78%)!important;border-bottom-color:#bf6473!important}
+html body dialog.cl676-storyarchive :is(.cl213-body,.cl264-art){background:#191820!important;border-color:#735460!important}
+html body dialog.cl676-storyarchive :is(.cl213-phase,.cl264-caption,.cl167-gallery-grid button){background:#302832!important;color:#e9c6cc!important;border-color:#735460!important}
+html body dialog.cl676-storyarchive .cl213-body>article{border-color:#51434c!important}
+html body dialog.cl676-storyarchive .cl213-body>article[data-cl270-current]{background:#372733!important;border-inline-start-color:#dc4b5b!important}
+html body dialog.cl676-storyarchive input[type=search]{background:#211d26!important;border-color:#805963!important;color:#f4eae8!important}
+html body dialog.cl676-storyarchive>footer{background:#29232d!important;border-color:#78505c!important;color:#d9c6cc!important}
+html body dialog.cl676-storyarchive>footer button:is(.gold,[data-close]){background:var(--bf-action)!important;color:#fff7f6!important;border-color:#df6270!important}
+html body dialog.cl670-story-archive :is(.cl298-clue,.cl200-facts article,.cl200-cast button,.cl671-record-count,.cl209-filters button[aria-pressed=false]){background:#302832!important;border-color:#77535f!important;color:#f2e8e8!important;border-radius:2px!important}
+html body dialog.cl670-story-archive .cl298-clue .cl209-fact{background:#272c2b!important;border-left-color:#a6cdb7!important;color:#f0eee6!important}
+html body dialog.cl670-story-archive :is(.cl314-source,.cl209-filters button[aria-pressed=true],.cl209-recordhead>span){background:#542b38!important;color:#fff2ed!important;border-color:#ec9aa7!important;border-radius:2px!important}
+html body dialog.cl670-story-archive .cl314-noteicon{background:#392a35!important;border-color:#a46b78!important}
+html body dialog.cl314-notebook :is(details,summary){border-color:#77535f!important}
+html body dialog.cl314-notebook .cl168-body>details{background:#2a252e!important;color:#f0e6e6!important;border-radius:2px!important}
+html body dialog.cl675-settings :is(.cl218-setting-group,.cl171-settings,.cl660-se-panel,.cl193-bgm-hint,.cl170-audio,.cl171-sample){background:#28232d!important;border-color:#77535f!important;color:#f4eae8!important;border-radius:2px!important}
+html body dialog.cl675-settings .cl171-size button[aria-pressed=true]{background:#542b38!important;border-color:#ec9aa7!important;color:#fff2ed!important}
+/* Accessibility setting remains stronger than the decorative skin. */
+html.cl171-reading :is(#app,#cl455-reader-host) .cl166-reader.cl158-novel>.cl158-dialog{background:#08090c!important;color:#fff!important;border-color:#e3dce1!important}
+html.cl171-reading :is(#app,#cl455-reader-host) .cl166-reader.cl158-novel>.cl158-dialog>p{color:#fff!important}
+html.cl171-reading :is(#app,#cl455-reader-host) .cl166-reader.cl158-novel>.cl158-dialog>b{color:#ffdfa4!important;background:#08090c!important}
+
+</style>
 </body></html>
