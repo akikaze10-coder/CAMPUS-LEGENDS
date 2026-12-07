@@ -2479,7 +2479,7 @@ const CL698_NEW=c=>!!c&&c.id.startsWith('x698_');
 
 for(const ev of ['pointerdown','pointermove','pointerup','pointercancel','scroll','blur','keydown','keyup','click'])window.addEventListener(ev,e=>window.cl969Capture?.(e),{capture:true,passive:true});
 window.addEventListener('click',e=>{if(typeof cl689Click==='function')cl689Click(e)},true);
-const VERSION='0.1070.0', KEY='campus_legends_v046_save', OLD_KEY='campus_legends_v045_save', LEGACY_KEY='campus_legends_v06_save', LEGACY1_KEY='campus_legends_v05_save';
+const VERSION='0.1072.0', KEY='campus_legends_v046_save', OLD_KEY='campus_legends_v045_save', LEGACY_KEY='campus_legends_v06_save', LEGACY1_KEY='campus_legends_v05_save';
 function cl697SelectionPool(pref){return UNIVERSITY_CARDS.filter(c=>c.prefecture===pref&&c.championshipEligible===true)}
 const CARD_BY_ID=Object.assign(Object.create(null),Object.fromEntries(UNIVERSITY_CARDS.map(c=>[c.id,c])));
 const RARITIES=['N','R','SR','SSR','UR','LEGEND'];
@@ -12458,7 +12458,7 @@ function cl490Dialogue(root,{cue,changedSpeaker,newScene,sameFace=false,text='',
 <style id="cl556-rei-arrival-style">
 .cl158-scene.cg img.cl158-bg[src$="story-03/rei-arrival.webp"],
 .cl205-viewhero img.bg[src$="story-03/rei-arrival.webp"],
-.cl396-replay-art img.bg[src$="story-03/rei-arrival.webp"]{object-position:center 18%!important;object-fit:cover!important}
+.cl396-replay-art img.bg[src$="story-03/rei-arrival.webp"]{object-position:var(--cl-cg-focus,50% 0%)!important;object-fit:cover!important}
 </style>
 <script id="cl492-shared-directional-presentation">
 /* v0.492: directional lines share geometry, palette, motion limits and disposal.
@@ -14709,8 +14709,8 @@ document.addEventListener('close',()=>{if(!cl555Ending)cl555EndingQueue();},true
 
 <style id="cl557-hero-entrance-style">
 .cl158-scene:has(>img.cl158-bg[src$="story-03/rei-arrival.webp"]){background:#241b33!important;isolation:isolate}
-#app .cl401-reader .cl158-scene.cg>img.cl158-bg[src$="story-03/rei-arrival.webp"]{object-position:50% 0%!important;transform:none!important;scale:1!important;animation:none!important;filter:none!important}
-@media(orientation:landscape){#app .cl401-reader .cl158-scene.cg>img.cl158-bg[src$="story-03/rei-arrival.webp"]{object-fit:contain!important;object-position:center!important}.cl158-scene:has(>img.cl158-bg[src$="story-03/rei-arrival.webp"]){background:radial-gradient(ellipse at 50% 30%,#73506d,#241b33 56%,#121727)!important}}
+#app .cl401-reader .cl158-scene.cg>img.cl158-bg[src$="story-03/rei-arrival.webp"]{object-position:var(--cl-cg-focus,50% 0%)!important;transform:none!important;scale:1!important;animation:none!important;filter:none!important}
+@media(orientation:landscape){#app .cl401-reader .cl158-scene.cg>img.cl158-bg[src$="story-03/rei-arrival.webp"]{object-fit:contain!important;object-position:var(--cl-cg-focus,50% 0%)!important}.cl158-scene:has(>img.cl158-bg[src$="story-03/rei-arrival.webp"]){background:radial-gradient(ellipse at 50% 30%,#73506d,#241b33 56%,#121727)!important}}
 .cl557-entrance{position:absolute!important;inset:0!important;overflow:hidden;z-index:9!important;pointer-events:none!important;border-radius:inherit;isolation:isolate}
 .cl557-entrance svg{display:block;position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
 .cl557-entrance:not([data-run]) .cl557-optics{opacity:0}
@@ -30126,7 +30126,7 @@ window.addEventListener('pagehide',()=>{clearTimeout(cl1005PromptTimer);cl1005Pr
 @keyframes cl1006RouteWait{0%{opacity:0;transform:translate(-50%,-8px)}14%,83%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,-5px)}}
 .cl464-announcement .cl464-title{border-block:1px solid #e6c69a;box-shadow:0 12px 40px #000b,0 0 30px #e8bc8438}.cl464-announcement .cl464-title b{color:#fff0d2;text-shadow:0 2px 8px #000,0 0 18px #eec18b80}
 /* Retain the full top edge AND both sides of the arrival CG, independent of frame aspect. */
-:is(#app,#cl455-reader-host) :is(#cl425-specificity,.cl166-reader)>.cl158-scene.cg>img.cl158-bg[src*="/rei-arrival.webp"],.cl396-replay-art img.bg[src*="/rei-arrival.webp"],.cl205-viewhero img.bg[src*="/rei-arrival.webp"],.cl394-bookend .cl210-worldart img[src*="/rei-arrival.webp"],.cl930-ending .cl930-cg img[src*="/rei-arrival.webp"]{object-fit:contain!important;object-position:center top!important;transform:none!important;scale:1!important;translate:none!important;animation:none!important;filter:none!important;opacity:1!important}
+:is(#app,#cl455-reader-host) :is(#cl425-specificity,.cl166-reader)>.cl158-scene.cg>img.cl158-bg[src*="/rei-arrival.webp"],.cl396-replay-art img.bg[src*="/rei-arrival.webp"],.cl205-viewhero img.bg[src*="/rei-arrival.webp"],.cl394-bookend .cl210-worldart img[src*="/rei-arrival.webp"],.cl930-ending .cl930-cg img[src*="/rei-arrival.webp"]{object-fit:contain!important;object-position:var(--cl-cg-focus,50% 0%)!important;transform:none!important;scale:1!important;translate:none!important;animation:none!important;filter:none!important;opacity:1!important}
 :is(#app,#cl455-reader-host) .cl158-scene.cg:has(>img[src*="/rei-arrival.webp"]),.cl394-bookend .cl210-worldart:has(img[src*="/rei-arrival.webp"]){background:radial-gradient(ellipse at 50% 28%,#51465f,#251e32 65%,#171524)!important}
 .cl394-bookend .cl210-worldart:has(img[src*="/rei-arrival.webp"])::before{background:none!important}.cl394-bookend .cl210-worldart:has(img[src*="/rei-arrival.webp"]) .cl210-worldcaption{display:none!important}
 @media(orientation:landscape) and (max-height:450px){.cl1006-choice-notice{gap:4px;padding:6px}.cl1006-route-notice{top:8%;padding:6px;gap:4px}}
@@ -31451,7 +31451,7 @@ html body #app .bigcard>.cl1065-detail-card.cl878-showcase .cl-foot .cl-exchange
 /* Uniform visible picture area, not simply identical containers with letterboxes. Centre crops never alter source files. */
 html body .cl930-ending .cl932-filmstrip .cl930-cg{width:100%!important;max-width:480px!important;height:auto!important;min-height:0!important;aspect-ratio:4/3!important;flex:0 0 auto!important;display:block!important;margin:0!important;padding:0!important;border:0!important;overflow:hidden!important}
 html body .cl930-ending .cl932-filmstrip .cl930-cg>.cl1029-shot{width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;aspect-ratio:4/3!important;padding:0!important;border:0!important;overflow:hidden!important;display:block!important}
-html body .cl930-ending .cl932-filmstrip .cl930-cg>.cl1029-shot>img{position:static!important;width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;max-width:none!important;object-fit:cover!important;object-position:center!important;aspect-ratio:auto!important;transform:none!important;translate:none!important;scale:1!important;margin:0!important;border:0!important;display:block!important}
+html body .cl930-ending .cl932-filmstrip .cl930-cg>.cl1029-shot>img{position:static!important;width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;max-width:none!important;object-fit:cover!important;object-position:var(--cl-cg-focus,50% 50%)!important;aspect-ratio:auto!important;transform:none!important;translate:none!important;scale:1!important;margin:0!important;border:0!important;display:block!important}
 @media(max-height:500px) and (min-width:650px){html body .cl930-ending .cl932-filmstrip .cl930-cg{max-width:340px!important}}
 html body .cl930-ending .cl934-card-inner>.ucard.cl1062-menu-card{height:auto!important;margin:0!important;flex:none!important;padding:0!important}
 html body .cl930-ending .cl934-card-inner .cl1062-menu-card .cl-art>img:not(.cl92-face){object-position:center 12%!important}
@@ -31468,4 +31468,9 @@ html body .cl1070-post .cl1024-next>span{font-weight:450!important;letter-spacin
 </style><script id="cl1070-audio-recovery">
 /* Original PCM stays the first choice. This path is reached only if a resource failed to load. */
 function cl1070LegacyFallback(type){const map={clash:'board-reveal',skill:'skill','skill-ally':'link','skill-field':'field','skill-rival':'skill-rival',counter:'counter',special:'specialist',combo:'combo-four',combo5:'combo-five',super:'combo-six','combo-rival':'combo-rival',intro:'match-entry','promotion-intro':'match-decisive',settle:'board-decisive',win:'judgment-win',lose:'judgment-loss',rare:'episode',rankup:'episode','promotion-unlock':'episode'};if(map[type])cl170Play(cl509SoundName(map[type]),true);}
-</script></body></html>
+</script><style id="cl1071-cg-asset-focus">
+/* Asset-specific focal points, not per-scene offsets. Maintain this registry when changing CG layouts. */
+img:is([src$="story-03/rei-arrival.webp"],[src*="story-03/rei-arrival.webp?"],[src*="story-03/rei-arrival.webp#"]){--cl-cg-focus:50% 0%;}
+/* Existing CG/replay/recap fit policy is unchanged; use the same focus for the arrival asset. */
+html body img:is([src$="story-03/rei-arrival.webp"],[src*="story-03/rei-arrival.webp?"],[src*="story-03/rei-arrival.webp#"]){object-position:var(--cl-cg-focus)!important}
+</style></body></html>
