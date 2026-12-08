@@ -1,6 +1,7 @@
 v0.1138 SE管理
 se-bank.js の bank が唯一の音源台帳。24音（評価済み・基準15、V17暫定9）。元WAV SHA256、配布WAV SHA256、用途、状態、長さを保持。配布は48kHz PCM16、音色加工なし。交換時は新ハッシュのファイル名にし、bank と sw.js ASSETS を更新。旧ファイルは削除せず、未制作用途・未読込時は従来音を使用。BGM・ボイス・音ゲー対象外。
 1142: route のみ暫定差し替え（旧音を5半音下げ、時間を維持）。旧ファイル保管。紙・本・デッキ遷移は既存の select178 に統一。灯の立会人名の発見は既存 contradiction を使用。
+1143: エンドロール後の入学案内・第2章専用音を2件追加。cl1088:evidence と cl1088:chapter を専用ファミリーへ。後者は従来勝利系扱いのためストーリー勝利SE抑止に該当していた。旧合成音は未読込時のフォールバック。新音は暫定採用、レシピ同梱、旧24音は変更なし。
 {
   "card_place": {
     "source": "reference/b01_card_place.wav",
@@ -219,5 +220,27 @@ se-bank.js の bank が唯一の音源台帳。24音（評価済み・基準15�
     "asset_sha256": "165fa1f616d363d428c95e98eca8075e218f4bbcce26765b36e3a4aae550ab77",
     "duration": 5.4,
     "sample_rate": 48000
+  },
+  "post_evidence": {
+    "source": "se-recipes/post_evidence.json",
+    "status": "provisional_v1143",
+    "sha256": "7c2145b01ec2f8c977fc80b1eb21a32c97aa639850cabc795193e2c2388fd468",
+    "path": "sfx/studio/post_evidence-7c2145b01ec2.wav",
+    "asset_sha256": "7c2145b01ec2f8c977fc80b1eb21a32c97aa639850cabc795193e2c2388fd468",
+    "duration": 4.62,
+    "sample_rate": 48000,
+    "generator": "SE STUDIO V17 tailgraph",
+    "recipe_sha256": "06d3865b1fae8a9e15678eccd8b48b9d060104c90598f0a397a8e634e0882102"
+  },
+  "post_chapter": {
+    "source": "se-recipes/post_chapter.json",
+    "status": "provisional_v1143",
+    "sha256": "78ad17f527e1652d87ffb0eeab516304a9b7738821f938ff48a27b934b662810",
+    "path": "sfx/studio/post_chapter-78ad17f527e1.wav",
+    "asset_sha256": "78ad17f527e1652d87ffb0eeab516304a9b7738821f938ff48a27b934b662810",
+    "duration": 5.66,
+    "sample_rate": 48000,
+    "generator": "SE STUDIO V17 tailgraph",
+    "recipe_sha256": "ee68cd0f6eda961539f884f0b4709656e837c7e30304bcaf615cd5b7995eeb38"
   }
 }
