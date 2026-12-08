@@ -1,5 +1,6 @@
 v0.1138 SE管理
 se-bank.js の bank が唯一の音源台帳。24音（評価済み・基準15、V17暫定9）。元WAV SHA256、配布WAV SHA256、用途、状態、長さを保持。配布は48kHz PCM16、音色加工なし。交換時は新ハッシュのファイル名にし、bank と sw.js ASSETS を更新。旧ファイルは削除せず、未制作用途・未読込時は従来音を使用。BGM・ボイス・音ゲー対象外。
+1142: route のみ暫定差し替え（旧音を5半音下げ、時間を維持）。旧ファイル保管。紙・本・デッキ遷移は既存の select178 に統一。灯の立会人名の発見は既存 contradiction を使用。
 {
   "card_place": {
     "source": "reference/b01_card_place.wav",
@@ -200,13 +201,15 @@ se-bank.js の bank が唯一の音源台帳。24音（評価済み・基準15�
     "sample_rate": 48000
   },
   "route": {
-    "source": "sounds/route.wav",
-    "status": "provisional_v17",
+    "source": "sounds/route.wav / V1142 pitch -5 semitones",
+    "status": "provisional_v1142",
     "sha256": "b1637d646695c1439a636d5aaa59b792208c50af718e9cb655196be59c0bf596",
-    "path": "sfx/studio/route-b1637d646695.wav",
-    "asset_sha256": "8d6871082cd79f5af91c3b3d301b00bed040845ea86bd75d655a7adc098e9064",
+    "path": "sfx/studio/route-low-c5416964d73d.wav",
+    "asset_sha256": "c5416964d73d1bf2589a4b9fe3434e846e116e9f9b44cf229e6503a0c27826b0",
     "duration": 4.64,
-    "sample_rate": 48000
+    "sample_rate": 48000,
+    "derived_from_asset_sha256": "8d6871082cd79f5af91c3b3d301b00bed040845ea86bd75d655a7adc098e9064",
+    "pitch_semitones": -5
   },
   "win": {
     "source": "sounds/win.wav",
