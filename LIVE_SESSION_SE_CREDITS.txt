@@ -1,0 +1,9 @@
+SHIMMER (CAMPUS LEGENDS v0.1421)
+Original editing of CC0 instrument recordings, no commercial game sounds.
+Virtuosity Drums: Versilian Studios / Karoryfer Samples, performed by Austin McMahon (drum kit).
+https://github.com/sfzinstruments/virtuosity_drums
+CC0-1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+Close percussion samples: sleighbells rr1/3, tambourine rr1/4, muted triangle rr1/4.
+Cymbal sample delivery: Keyboardia, acoustic-hihat-closed/open, acoustic-crash, sources 0007/0011; same CC0 source.
+https://github.com/adewale/keyboardia/blob/main/app/public/instruments/LICENSE.md
+Edited: attack alignment, filtering, weighted layering, short decay, variant bank, mix.
