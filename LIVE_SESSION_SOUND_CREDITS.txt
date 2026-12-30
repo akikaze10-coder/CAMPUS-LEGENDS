@@ -1,0 +1,5 @@
+Original source: AFR Kick Drum Sample Pack 2024, xyproto
+https://github.com/xyproto/synth/releases/tag/v1.4.4
+CC0 1.0 Universal. Source single percussion hits: videogame_kick_1.wav, videogame_kick_2.wav, 909_classic.wav.
+Modified: resampling, filtering, saturation, envelope shortening, level balancing.
+No video game commercial recordings or music samples are included in this sound bank.
