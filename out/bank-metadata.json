@@ -1,0 +1,902 @@
+{
+  "kick": {
+    "tap": [
+      {
+        "file": "kick_tap_1.wav",
+        "source": "A_KICK",
+        "length_ms": 200.0,
+        "peak": 0.76,
+        "rms65": 0.21584,
+        "sha256": "2247e0be93e0e9303fbbfd102f5b9a5b31c24a1dd8bb319c92ee19f149a9269d",
+        "source_ids": [
+          "room_kick_14"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "kick_tap_2.wav",
+        "source": "room_kick_11",
+        "length_ms": 205.03,
+        "peak": 0.54649,
+        "rms65": 0.23,
+        "sha256": "f57ed7207dcd83e11fa333105f90485d1e53c0ac88c1937e6381c89bc5f902ce",
+        "source_ids": [
+          "room_kick_11"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "kick_tap_3.wav",
+        "source": "room_kick_16",
+        "length_ms": 200.0,
+        "peak": 0.61792,
+        "rms65": 0.23,
+        "sha256": "2e62f875e0de588590a2f119cd882012b66a2dde470c6c816f82b9c4b7c8b8bf",
+        "source_ids": [
+          "room_kick_16"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ],
+    "release": [
+      {
+        "file": "kick_release_1.wav",
+        "source": "A_KICK",
+        "length_ms": 100.0,
+        "peak": 0.72076,
+        "rms65": 0.23,
+        "sha256": "6655116dd3da38471645a9338040284c9ad7389698e89013957b1c056a8d5e5a",
+        "source_ids": [
+          "room_kick_14"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "kick_release_2.wav",
+        "source": "room_kick_11",
+        "length_ms": 100.0,
+        "peak": 0.56437,
+        "rms65": 0.23,
+        "sha256": "3526c1d64a989005fd275665373bec14426a3a2fe317c473f2c8f9beab03cf48",
+        "source_ids": [
+          "room_kick_11"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "kick_release_3.wav",
+        "source": "room_kick_16",
+        "length_ms": 100.0,
+        "peak": 0.59514,
+        "rms65": 0.23,
+        "sha256": "358ec7b60ade74290d4fefa232f291bfa1bbb64fc05027b5f810b3d10ece5a08",
+        "source_ids": [
+          "room_kick_16"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ],
+    "cue": [
+      {
+        "file": "kick_cue_1.wav",
+        "source": "A_KICK",
+        "length_ms": 65.0,
+        "peak": 0.76,
+        "rms65": 0.19486,
+        "sha256": "091a7f8a2f3a02c8b1874322e4d38de9d894435053c21672927e2f1ffc07d39c",
+        "source_ids": [
+          "room_kick_14"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "kick_cue_2.wav",
+        "source": "room_kick_11",
+        "length_ms": 65.0,
+        "peak": 0.68678,
+        "rms65": 0.23,
+        "sha256": "be77a47acd4362dc490c12d7e8f74a598195afa7b2071d2039a246ae5e3350f1",
+        "source_ids": [
+          "room_kick_11"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "kick_cue_3.wav",
+        "source": "room_kick_16",
+        "length_ms": 65.0,
+        "peak": 0.7307,
+        "rms65": 0.23,
+        "sha256": "b7c82dd16f16c95246e764c39f17f9de0096e9cff381a741d2f860942d991bf8",
+        "source_ids": [
+          "room_kick_16"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ],
+    "flick": [
+      {
+        "file": "kick_flick_1.wav",
+        "source": "A_KICK",
+        "length_ms": 200.0,
+        "peak": 0.76,
+        "rms65": 0.21211,
+        "sha256": "a99f77afd48f7f6627436d764832b15db69df1dbb75f89c8ae726a3787bf827a",
+        "source_ids": [
+          "room_kick_14"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "kick_flick_2.wav",
+        "source": "room_kick_11",
+        "length_ms": 205.03,
+        "peak": 0.54917,
+        "rms65": 0.23,
+        "sha256": "8cd3e1f9ba76ee3b815a85fe77ca16c5bdd94f77ab478405b548ad2ae3c320c3",
+        "source_ids": [
+          "room_kick_11"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "kick_flick_3.wav",
+        "source": "room_kick_16",
+        "length_ms": 200.0,
+        "peak": 0.62813,
+        "rms65": 0.23,
+        "sha256": "1e408cc8e4dd2eeb562bcb38cdc4d16d371111432e75acba891b55515b8b7d28",
+        "source_ids": [
+          "room_kick_16"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ]
+  },
+  "tom": {
+    "tap": [
+      {
+        "file": "tom_tap_1.wav",
+        "source": "B_TOM",
+        "length_ms": 130.0,
+        "peak": 0.76,
+        "rms65": 0.17234,
+        "sha256": "77a989252cbb928e7e00c07de17949021a9a8c4c99937ab4ae33c4cc97caee81",
+        "source_ids": [
+          "between_floor_tom_05"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "tom_tap_2.wav",
+        "source": "between_floor_tom_02",
+        "length_ms": 135.03,
+        "peak": 0.67433,
+        "rms65": 0.23,
+        "sha256": "675ca46b47b4c983319ac71d1142368f9e8f76f5db5c9b2926d4a55c1397cdb7",
+        "source_ids": [
+          "between_floor_tom_02"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "tom_tap_3.wav",
+        "source": "between_floor_tom_03",
+        "length_ms": 135.03,
+        "peak": 0.76,
+        "rms65": 0.21528,
+        "sha256": "dcac581ec058b36c067af8d9cd7a01a192eb2f5b4303a60a1c530029a94ac0ba",
+        "source_ids": [
+          "between_floor_tom_03"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ],
+    "release": [
+      {
+        "file": "tom_release_1.wav",
+        "source": "B_TOM",
+        "length_ms": 100.0,
+        "peak": 0.76,
+        "rms65": 0.17076,
+        "sha256": "f26f9e6c3c466f49f360d811c72fb311205f3a1e85f7a26ca8b2991613d787d1",
+        "source_ids": [
+          "between_floor_tom_05"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "tom_release_2.wav",
+        "source": "between_floor_tom_02",
+        "length_ms": 100.0,
+        "peak": 0.67727,
+        "rms65": 0.23,
+        "sha256": "daa7128b5afa8ad720ec824f967a5b6e094e4558c4aa907164fc4d7dbc2b97f2",
+        "source_ids": [
+          "between_floor_tom_02"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "tom_release_3.wav",
+        "source": "between_floor_tom_03",
+        "length_ms": 100.0,
+        "peak": 0.76,
+        "rms65": 0.21392,
+        "sha256": "8f53f2228ac7842cdaf9703763302953c504f36a812a380fae939043658de524",
+        "source_ids": [
+          "between_floor_tom_03"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ],
+    "cue": [
+      {
+        "file": "tom_cue_1.wav",
+        "source": "B_TOM",
+        "length_ms": 65.0,
+        "peak": 0.76,
+        "rms65": 0.16882,
+        "sha256": "1e34981a251304111150c020bde73fb526bfc213d8e5025828b59132077d90f7",
+        "source_ids": [
+          "between_floor_tom_05"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "tom_cue_2.wav",
+        "source": "between_floor_tom_02",
+        "length_ms": 65.0,
+        "peak": 0.75359,
+        "rms65": 0.23,
+        "sha256": "6a5eac42c10ce4e0613da5b138c6ce78349bae3a9141a16af37522421cefc42b",
+        "source_ids": [
+          "between_floor_tom_02"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "tom_cue_3.wav",
+        "source": "between_floor_tom_03",
+        "length_ms": 65.0,
+        "peak": 0.76,
+        "rms65": 0.19363,
+        "sha256": "ffc2b12ed7bad5de8d9f9ee03f0366bdd7690563c7dfff8d039aa87d9c3987b7",
+        "source_ids": [
+          "between_floor_tom_03"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ],
+    "flick": [
+      {
+        "file": "tom_flick_1.wav",
+        "source": "B_TOM",
+        "length_ms": 130.0,
+        "peak": 0.76,
+        "rms65": 0.17188,
+        "sha256": "92848a47ddebe404c9e18355084e28c7ff889db5d441caea82d3c999ba340135",
+        "source_ids": [
+          "between_floor_tom_05"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "tom_flick_2.wav",
+        "source": "between_floor_tom_02",
+        "length_ms": 135.03,
+        "peak": 0.67477,
+        "rms65": 0.23,
+        "sha256": "d4669946fabed6139fcf0b04d454a5d7839ad0a1f945e468d89d143920b27589",
+        "source_ids": [
+          "between_floor_tom_02"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "tom_flick_3.wav",
+        "source": "between_floor_tom_03",
+        "length_ms": 135.03,
+        "peak": 0.76,
+        "rms65": 0.21553,
+        "sha256": "d5e62d03f8452597b39cf2c85e59043c9018c8f0484d98c5ab8e7f209e3e1dc1",
+        "source_ids": [
+          "between_floor_tom_03"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ]
+  },
+  "bass": {
+    "tap": [
+      {
+        "file": "bass_tap_1.wav",
+        "source": "C_BASS",
+        "length_ms": 180.0,
+        "peak": 0.76,
+        "rms65": 0.14972,
+        "sha256": "94db6cf279f120bb45548e65c81f177ca9895ec7cf2dac5007e6e52d2cbf5362",
+        "source_ids": [
+          "room_muted_bass_29"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "bass_tap_2.wav",
+        "source": "room_muted_bass_32",
+        "length_ms": 180.0,
+        "peak": 0.76,
+        "rms65": 0.16822,
+        "sha256": "f822c17fae13558fa99b906df6145c4a11aa12a129d66966d737ff3283247a52",
+        "source_ids": [
+          "room_muted_bass_32"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "bass_tap_3.wav",
+        "source": "room_muted_bass_36",
+        "length_ms": 195.0,
+        "peak": 0.76,
+        "rms65": 0.13843,
+        "sha256": "9d5ae73ec75137a3077a86be4703b6afc5e4952f6d7191c4ce61459668c00bd0",
+        "source_ids": [
+          "room_muted_bass_36"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ],
+    "release": [
+      {
+        "file": "bass_release_1.wav",
+        "source": "C_BASS",
+        "length_ms": 100.0,
+        "peak": 0.76,
+        "rms65": 0.20301,
+        "sha256": "fe2f616ba6a0070484256a98664ad0e791ab966d4e2eed5758fe932387bcb6ff",
+        "source_ids": [
+          "room_muted_bass_29"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "bass_release_2.wav",
+        "source": "room_muted_bass_32",
+        "length_ms": 100.0,
+        "peak": 0.76,
+        "rms65": 0.21922,
+        "sha256": "ea0bd306f19843fc40b91c0d55698128faf40d4d2c3c072206514a4224fa2ea5",
+        "source_ids": [
+          "room_muted_bass_32"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "bass_release_3.wav",
+        "source": "room_muted_bass_36",
+        "length_ms": 100.0,
+        "peak": 0.74401,
+        "rms65": 0.23,
+        "sha256": "7dea3b8710e5942e0c359bc6b98bab2d254dc628a9e166760807003d34957ba9",
+        "source_ids": [
+          "room_muted_bass_36"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ],
+    "cue": [
+      {
+        "file": "bass_cue_1.wav",
+        "source": "C_BASS",
+        "length_ms": 65.0,
+        "peak": 0.73551,
+        "rms65": 0.23,
+        "sha256": "37085c259b008cb04531d0a03ad8069de33c47e4b22ea92b6ff3e83823e38140",
+        "source_ids": [
+          "room_muted_bass_29"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "bass_cue_2.wav",
+        "source": "room_muted_bass_32",
+        "length_ms": 65.0,
+        "peak": 0.68918,
+        "rms65": 0.23,
+        "sha256": "50875ec12e1c9c1618fb7c7df934ca8ede900ec17059b34dfdcf1a231162efd7",
+        "source_ids": [
+          "room_muted_bass_32"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "bass_cue_3.wav",
+        "source": "room_muted_bass_36",
+        "length_ms": 65.0,
+        "peak": 0.56273,
+        "rms65": 0.23,
+        "sha256": "df0adf2f2612dfad939a872ac86ea02d66702a3ad503102f1e4a1b566f9b21dc",
+        "source_ids": [
+          "room_muted_bass_36"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ],
+    "flick": [
+      {
+        "file": "bass_flick_1.wav",
+        "source": "C_BASS",
+        "length_ms": 180.0,
+        "peak": 0.76,
+        "rms65": 0.14969,
+        "sha256": "f84a4bbb5253bd2976979f23b0f62e931b3e8b6ad633bbb5c434e56eb0de1e5f",
+        "source_ids": [
+          "room_muted_bass_29"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "bass_flick_2.wav",
+        "source": "room_muted_bass_32",
+        "length_ms": 180.0,
+        "peak": 0.76,
+        "rms65": 0.16809,
+        "sha256": "c66ed34565fb584c54658495a3481a160f6932979125999336d60ecfabe54cbb",
+        "source_ids": [
+          "room_muted_bass_32"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "bass_flick_3.wav",
+        "source": "room_muted_bass_36",
+        "length_ms": 195.0,
+        "peak": 0.76,
+        "rms65": 0.13809,
+        "sha256": "4059c7fdcfc5325fcd40eb7f121acc10648d650257eec6f1b5b7c5d33e8bf80e",
+        "source_ids": [
+          "room_muted_bass_36"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ]
+  },
+  "snare": {
+    "tap": [
+      {
+        "file": "snare_tap_1.wav",
+        "source": "D_SNARE",
+        "length_ms": 130.0,
+        "peak": 0.76,
+        "rms65": 0.2049,
+        "sha256": "a2a2a286d817cf8510eae51ea647e49321b00534a4ec989905294c1164eeb8e2",
+        "source_ids": [
+          "between_snare_body_11"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "snare_tap_2.wav",
+        "source": "between_snare_body_13",
+        "length_ms": 130.0,
+        "peak": 0.76,
+        "rms65": 0.14209,
+        "sha256": "2278f4154ed1aee85d4396a1154d8736c475966a70b16fee26c880914f6167a4",
+        "source_ids": [
+          "between_snare_body_13"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ],
+    "release": [
+      {
+        "file": "snare_release_1.wav",
+        "source": "D_SNARE",
+        "length_ms": 100.0,
+        "peak": 0.76,
+        "rms65": 0.20358,
+        "sha256": "321d871e31e8bc78252a685d281b9106347b3aee5a5160ce509242b471cf1e8b",
+        "source_ids": [
+          "between_snare_body_11"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "snare_release_2.wav",
+        "source": "between_snare_body_13",
+        "length_ms": 100.0,
+        "peak": 0.76,
+        "rms65": 0.13597,
+        "sha256": "5af002b41b85496f4e5ad43c319d108a1b209fbf9e770a0b4574e693d15482ea",
+        "source_ids": [
+          "between_snare_body_13"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ],
+    "cue": [
+      {
+        "file": "snare_cue_1.wav",
+        "source": "D_SNARE",
+        "length_ms": 65.0,
+        "peak": 0.76,
+        "rms65": 0.1881,
+        "sha256": "f38972ffe0793d8a36e1ced2d2b84771575b0391bc0350e3046ea62e62a868d0",
+        "source_ids": [
+          "between_snare_body_11"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "snare_cue_2.wav",
+        "source": "between_snare_body_13",
+        "length_ms": 65.0,
+        "peak": 0.76,
+        "rms65": 0.13548,
+        "sha256": "8668121c89232276cc847e5b3dae318efa8889a81cb20d05c8a8224fde5bca4c",
+        "source_ids": [
+          "between_snare_body_13"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ],
+    "flick": [
+      {
+        "file": "snare_flick_1.wav",
+        "source": "D_SNARE",
+        "length_ms": 130.0,
+        "peak": 0.76,
+        "rms65": 0.20368,
+        "sha256": "f7400b7a7c332af3ea2f3b5ae56e52ce815d7b4bfb16d88f1d0068417562415d",
+        "source_ids": [
+          "between_snare_body_11"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "snare_flick_2.wav",
+        "source": "between_snare_body_13",
+        "length_ms": 130.0,
+        "peak": 0.76,
+        "rms65": 0.14378,
+        "sha256": "324a22d27160a288b818950fd9695dfdf022b8c55cd4e79ebc44b13a6b12cd71",
+        "source_ids": [
+          "between_snare_body_13"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ]
+  },
+  "layer": {
+    "tap": [
+      {
+        "file": "layer_tap_1.wav",
+        "source": "E_LAYER",
+        "length_ms": 200.0,
+        "peak": 0.65401,
+        "rms65": 0.23,
+        "sha256": "27ab76726d1ad66bac83c2a246af24157e05dc0904d59a08178458772cb034d1",
+        "source_ids": [
+          "room_kick_14",
+          "between_floor_tom_05"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "layer_tap_2.wav",
+        "source": "kick+tom",
+        "length_ms": 205.03,
+        "peak": 0.7081,
+        "rms65": 0.23,
+        "sha256": "0e3d2299d6f210eacfb14d9657b40db1f4807ce23a75dd6ba11a1bc646933ec5",
+        "source_ids": [
+          "room_kick_11",
+          "between_floor_tom_02"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "layer_tap_3.wav",
+        "source": "kick+tom",
+        "length_ms": 200.0,
+        "peak": 0.54692,
+        "rms65": 0.23,
+        "sha256": "373f6a7c5a7f6676a315d79f207240eac803c3eee1ab8bb123d0cc953e18137e",
+        "source_ids": [
+          "room_kick_16",
+          "between_floor_tom_03"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ],
+    "release": [
+      {
+        "file": "layer_release_1.wav",
+        "source": "E_LAYER",
+        "length_ms": 100.0,
+        "peak": 0.65092,
+        "rms65": 0.23,
+        "sha256": "87ec6320d3f29df38a3e4304e976b7e7b90b123c1cee78d828bcd59444deafd6",
+        "source_ids": [
+          "room_kick_14",
+          "between_floor_tom_05"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "layer_release_2.wav",
+        "source": "kick+tom",
+        "length_ms": 100.0,
+        "peak": 0.71435,
+        "rms65": 0.23,
+        "sha256": "1c54cf55ad0b9a4dadf42c7dc4cfa7d53df580c2b7f1b4524e4abb0f8d2ebb3f",
+        "source_ids": [
+          "room_kick_11",
+          "between_floor_tom_02"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "layer_release_3.wav",
+        "source": "kick+tom",
+        "length_ms": 100.0,
+        "peak": 0.54077,
+        "rms65": 0.23,
+        "sha256": "17bb3c386174c214af5cf32f04af3581c39b516d2c1aed43974efc3154f2c0db",
+        "source_ids": [
+          "room_kick_16",
+          "between_floor_tom_03"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ],
+    "cue": [
+      {
+        "file": "layer_cue_1.wav",
+        "source": "E_LAYER",
+        "length_ms": 65.0,
+        "peak": 0.75445,
+        "rms65": 0.23,
+        "sha256": "3572a3b4f258c71c8fade67e6ec797f8f7919a8cc147f9e895ee741a51e1dc69",
+        "source_ids": [
+          "room_kick_14",
+          "between_floor_tom_05"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "layer_cue_2.wav",
+        "source": "kick+tom",
+        "length_ms": 65.0,
+        "peak": 0.76,
+        "rms65": 0.20986,
+        "sha256": "c29636506953c2e29e8b8a5940d4f07ae0625eee6a70404337f7244d8a5f3cb6",
+        "source_ids": [
+          "room_kick_11",
+          "between_floor_tom_02"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "layer_cue_3.wav",
+        "source": "kick+tom",
+        "length_ms": 65.0,
+        "peak": 0.64864,
+        "rms65": 0.23,
+        "sha256": "8c9a912a504054e3f15ed9c3c68e77469e00ba7db2c70f180d3debc5d064038f",
+        "source_ids": [
+          "room_kick_16",
+          "between_floor_tom_03"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ],
+    "flick": [
+      {
+        "file": "layer_flick_1.wav",
+        "source": "E_LAYER",
+        "length_ms": 200.0,
+        "peak": 0.65809,
+        "rms65": 0.23,
+        "sha256": "7c36d1d2f7eb6433e989e799271075d5f91d6c168debba68493c2f756de62b71",
+        "source_ids": [
+          "room_kick_14",
+          "between_floor_tom_05"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "layer_flick_2.wav",
+        "source": "kick+tom",
+        "length_ms": 205.03,
+        "peak": 0.71045,
+        "rms65": 0.23,
+        "sha256": "79e087591566e7f42dcfc6768d6ed3677d716a9791dae8eab951dd9e04d8f740",
+        "source_ids": [
+          "room_kick_11",
+          "between_floor_tom_02"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "layer_flick_3.wav",
+        "source": "kick+tom",
+        "length_ms": 200.0,
+        "peak": 0.54823,
+        "rms65": 0.23,
+        "sha256": "b1c078d7d6378781d3d632b97c37409d6c3e9150485a4af63a92751b07325ea3",
+        "source_ids": [
+          "room_kick_16",
+          "between_floor_tom_03"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ]
+  },
+  "body": {
+    "tap": [
+      {
+        "file": "body_tap_1.wav",
+        "source": "F_BODY_AIR",
+        "length_ms": 130.0,
+        "peak": 0.76,
+        "rms65": 0.17416,
+        "sha256": "829df632253b6c9b1ea4046759ec43098953fe6f3cdc8b1e3ea2c59c32160caf",
+        "source_ids": [
+          "between_floor_tom_05",
+          "room_muted_guitar_01"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "body_tap_2.wav",
+        "source": "tom+guitar",
+        "length_ms": 135.03,
+        "peak": 0.6999,
+        "rms65": 0.23,
+        "sha256": "ee37f4d5c57a008b0ec85079e9f184b84fa12c42735620afc9e99b004a048245",
+        "source_ids": [
+          "between_floor_tom_02",
+          "room_muted_guitar_01"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "body_tap_3.wav",
+        "source": "tom+guitar",
+        "length_ms": 135.03,
+        "peak": 0.76,
+        "rms65": 0.21358,
+        "sha256": "d7a6dffc5bf9889c198994cf9e87c333cf8469afaf13729f93b1da78b10d9642",
+        "source_ids": [
+          "between_floor_tom_03",
+          "room_muted_guitar_01"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ],
+    "release": [
+      {
+        "file": "body_release_1.wav",
+        "source": "F_BODY_AIR",
+        "length_ms": 100.0,
+        "peak": 0.76,
+        "rms65": 0.1736,
+        "sha256": "ea5d12bbbf98d3065542262a99dd88f89806175891476cf8ef6588a0cdc0a838",
+        "source_ids": [
+          "between_floor_tom_05",
+          "room_muted_guitar_01"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "body_release_2.wav",
+        "source": "tom+guitar",
+        "length_ms": 100.0,
+        "peak": 0.69519,
+        "rms65": 0.23,
+        "sha256": "65814440c26cc929192a32b31164f1162d7e92b3be3e64785d71d00eeba0cad9",
+        "source_ids": [
+          "between_floor_tom_02",
+          "room_muted_guitar_01"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "body_release_3.wav",
+        "source": "tom+guitar",
+        "length_ms": 100.0,
+        "peak": 0.76,
+        "rms65": 0.21428,
+        "sha256": "34ad921934609544caa8c0987be672b9a9eea450ea1d16cb9ca7666eacff9ca2",
+        "source_ids": [
+          "between_floor_tom_03",
+          "room_muted_guitar_01"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ],
+    "cue": [
+      {
+        "file": "body_cue_1.wav",
+        "source": "F_BODY_AIR",
+        "length_ms": 65.0,
+        "peak": 0.76,
+        "rms65": 0.17129,
+        "sha256": "ad2154226958dc0f5147ac31acaef1338352bb4f4da62adc71d6bd18a1e46808",
+        "source_ids": [
+          "between_floor_tom_05",
+          "room_muted_guitar_01"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "body_cue_2.wav",
+        "source": "tom+guitar",
+        "length_ms": 65.0,
+        "peak": 0.76,
+        "rms65": 0.22608,
+        "sha256": "6e912c769b11801c855912e948b60dbfc047defced0f7ca6a6cff4ab48fd1f2a",
+        "source_ids": [
+          "between_floor_tom_02",
+          "room_muted_guitar_01"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "body_cue_3.wav",
+        "source": "tom+guitar",
+        "length_ms": 65.0,
+        "peak": 0.76,
+        "rms65": 0.19336,
+        "sha256": "5b073b68dfa4bb19584690bea15c2c775964f36ee9fc864aa18482a91fe13766",
+        "source_ids": [
+          "between_floor_tom_03",
+          "room_muted_guitar_01"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ],
+    "flick": [
+      {
+        "file": "body_flick_1.wav",
+        "source": "F_BODY_AIR",
+        "length_ms": 130.0,
+        "peak": 0.76,
+        "rms65": 0.17356,
+        "sha256": "4ccf2b084175a89a80b325bc14b92959c9815019f4d618d004138a426340223e",
+        "source_ids": [
+          "between_floor_tom_05",
+          "room_muted_guitar_01"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "body_flick_2.wav",
+        "source": "tom+guitar",
+        "length_ms": 135.03,
+        "peak": 0.70103,
+        "rms65": 0.23,
+        "sha256": "aea96a6c6780607545fdb046e898cb681c33286d4953b61900118d14e4b32b85",
+        "source_ids": [
+          "between_floor_tom_02",
+          "room_muted_guitar_01"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      },
+      {
+        "file": "body_flick_3.wav",
+        "source": "tom+guitar",
+        "length_ms": 135.03,
+        "peak": 0.76,
+        "rms65": 0.2132,
+        "sha256": "2b32d6b23a97c5f055381811fe3d9a94523a544f334dcb1cafc80d674259a660",
+        "source_ids": [
+          "between_floor_tom_03",
+          "room_muted_guitar_01"
+        ],
+        "processing": "prior candidate for first variant; remaining raw approved processed samples. 32k resample, mono, two-pole HP/LP, short raised-cosine edges, peak/65ms normalization; no pitch shift, synthesis, added noise."
+      }
+    ]
+  }
+}

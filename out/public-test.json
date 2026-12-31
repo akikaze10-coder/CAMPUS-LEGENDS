@@ -1,0 +1,2367 @@
+{
+  "actualPublicMode": true,
+  "auto": {
+    "view": "play",
+    "selected": "story:between643",
+    "diff": 1,
+    "notes": 16,
+    "score": 16,
+    "counts": [
+      16,
+      0,
+      0,
+      0,
+      0
+    ],
+    "clock": 41.828382319727936,
+    "records": {
+      "preserved": {
+        "score": 500000,
+        "plays": 2
+      }
+    },
+    "progress": {
+      "played": 0,
+      "fc": 0,
+      "ap": 0,
+      "total": 170
+    },
+    "storageOK": true,
+    "playing": true,
+    "preview": false,
+    "previewTime": null,
+    "previewOffset": 0,
+    "menuReady": false,
+    "calibration": null,
+    "offset": 0,
+    "fx": 2,
+    "comfort": 1,
+    "feedbackVoices": 0,
+    "volume": 78,
+    "se": 90,
+    "musicGain": 0.6240000128746033,
+    "feedbackGain": 0.9800000190734863,
+    "soundStyle": "tom",
+    "lesson": false,
+    "confidence": 0.5626093760093717,
+    "period": 0.4689342403628118,
+    "sections": [
+      {
+        "t": 0,
+        "period": 0.768254,
+        "confidence": 0.281099
+      },
+      {
+        "t": 4.000907,
+        "period": 0.488889,
+        "confidence": 0.32537
+      },
+      {
+        "t": 8.001814,
+        "period": 0.349206,
+        "confidence": 0.442459
+      },
+      {
+        "t": 12.002721,
+        "period": 0.608617,
+        "confidence": 0.392273
+      },
+      {
+        "t": 16.003628,
+        "period": 0.478912,
+        "confidence": 0.442099
+      },
+      {
+        "t": 20.004535,
+        "period": 0.488889,
+        "confidence": 0.294447
+      },
+      {
+        "t": 24.005442,
+        "period": 0.728345,
+        "confidence": 0.346366
+      },
+      {
+        "t": 28.006349,
+        "period": 0.468934,
+        "confidence": 0.346258
+      },
+      {
+        "t": 32.007256,
+        "period": 0.478912,
+        "confidence": 0.491642
+      },
+      {
+        "t": 36.008163,
+        "period": 0.468934,
+        "confidence": 0.345385
+      },
+      {
+        "t": 40.00907,
+        "period": 0.618594,
+        "confidence": 0.257666
+      },
+      {
+        "t": 44.009977,
+        "period": 0.468934,
+        "confidence": 0.366174
+      },
+      {
+        "t": 48.010884,
+        "period": 0.468934,
+        "confidence": 0.509753
+      },
+      {
+        "t": 52.011791,
+        "period": 0.468934,
+        "confidence": 0.480448
+      },
+      {
+        "t": 56.012698,
+        "period": 0.468934,
+        "confidence": 0.455922
+      },
+      {
+        "t": 60.013605,
+        "period": 0.468934,
+        "confidence": 0.296725
+      },
+      {
+        "t": 64.014512,
+        "period": 0.478912,
+        "confidence": 0.399774
+      },
+      {
+        "t": 68.01542,
+        "period": 0.468934,
+        "confidence": 0.525931
+      },
+      {
+        "t": 72.016327,
+        "period": 0.468934,
+        "confidence": 0.620857
+      },
+      {
+        "t": 76.017234,
+        "period": 0.468934,
+        "confidence": 0.581341
+      },
+      {
+        "t": 80.018141,
+        "period": 0.468934,
+        "confidence": 0.611422
+      },
+      {
+        "t": 84.019048,
+        "period": 0.468934,
+        "confidence": 0.597084
+      },
+      {
+        "t": 88.019955,
+        "period": 0.478912,
+        "confidence": 0.456226
+      },
+      {
+        "t": 92.020862,
+        "period": 0.468934,
+        "confidence": 0.463022
+      },
+      {
+        "t": 96.021769,
+        "period": 0.468934,
+        "confidence": 0.563994
+      },
+      {
+        "t": 100.022676,
+        "period": 0.468934,
+        "confidence": 0.669495
+      },
+      {
+        "t": 104.023583,
+        "period": 0.468934,
+        "confidence": 0.652284
+      },
+      {
+        "t": 108.02449,
+        "period": 0.468934,
+        "confidence": 0.661458
+      },
+      {
+        "t": 112.025397,
+        "period": 0.468934,
+        "confidence": 0.667532
+      },
+      {
+        "t": 116.026304,
+        "period": 0.468934,
+        "confidence": 0.533803
+      },
+      {
+        "t": 120.027211,
+        "period": 0.70839,
+        "confidence": 0.366235
+      },
+      {
+        "t": 124.028118,
+        "period": 0.468934,
+        "confidence": 0.339206
+      },
+      {
+        "t": 128.029025,
+        "period": 0.468934,
+        "confidence": 0.460783
+      },
+      {
+        "t": 132.029932,
+        "period": 0.468934,
+        "confidence": 0.559197
+      },
+      {
+        "t": 136.030839,
+        "period": 0.468934,
+        "confidence": 0.516445
+      },
+      {
+        "t": 140.031746,
+        "period": 0.468934,
+        "confidence": 0.530781
+      },
+      {
+        "t": 144.032653,
+        "period": 0.468934,
+        "confidence": 0.529058
+      },
+      {
+        "t": 148.03356,
+        "period": 0.468934,
+        "confidence": 0.661481
+      },
+      {
+        "t": 152.034467,
+        "period": 0.468934,
+        "confidence": 0.61365
+      },
+      {
+        "t": 156.035374,
+        "period": 0.468934,
+        "confidence": 0.573235
+      },
+      {
+        "t": 160.036281,
+        "period": 0.468934,
+        "confidence": 0.599411
+      },
+      {
+        "t": 164.037188,
+        "period": 0.468934,
+        "confidence": 0.498567
+      },
+      {
+        "t": 168.038095,
+        "period": 0.468934,
+        "confidence": 0.483694
+      },
+      {
+        "t": 172.039002,
+        "period": 0.468934,
+        "confidence": 0.636137
+      },
+      {
+        "t": 176.039909,
+        "period": 0.468934,
+        "confidence": 0.671218
+      },
+      {
+        "t": 180.040816,
+        "period": 0.468934,
+        "confidence": 0.615551
+      },
+      {
+        "t": 184.041723,
+        "period": 0.468934,
+        "confidence": 0.589877
+      },
+      {
+        "t": 188.04263,
+        "period": 0.468934,
+        "confidence": 0.640444
+      },
+      {
+        "t": 192.043537,
+        "period": 0.468934,
+        "confidence": 0.584563
+      },
+      {
+        "t": 196.044444,
+        "period": 0.468934,
+        "confidence": 0.586945
+      },
+      {
+        "t": 200.045351,
+        "period": 0.468934,
+        "confidence": 0.805481
+      },
+      {
+        "t": 204.046259,
+        "period": 0.468934,
+        "confidence": 0.784511
+      },
+      {
+        "t": 208.047166,
+        "period": 0.468934,
+        "confidence": 0.761341
+      },
+      {
+        "t": 212.048073,
+        "period": 0.468934,
+        "confidence": 0.75672
+      },
+      {
+        "t": 216.04898,
+        "period": 0.468934,
+        "confidence": 0.843254
+      },
+      {
+        "t": 220.049887,
+        "period": 0.468934,
+        "confidence": 0.738698
+      },
+      {
+        "t": 224.050794,
+        "period": 0.468934,
+        "confidence": 0.691413
+      },
+      {
+        "t": 228.051701,
+        "period": 0.468934,
+        "confidence": 0.417803
+      },
+      {
+        "t": 232.052608,
+        "period": 0.518821,
+        "confidence": 0.467896
+      },
+      {
+        "t": 236.053515,
+        "period": 0.508844,
+        "confidence": 0.330861
+      },
+      {
+        "t": 240.054422,
+        "period": 0.468934,
+        "confidence": 0.357421
+      },
+      {
+        "t": 244.055329,
+        "period": 0.468934,
+        "confidence": 0.537531
+      },
+      {
+        "t": 248.056236,
+        "period": 0.468934,
+        "confidence": 0.666819
+      },
+      {
+        "t": 252.057143,
+        "period": 0.468934,
+        "confidence": 0.730823
+      },
+      {
+        "t": 256.05805,
+        "period": 0.468934,
+        "confidence": 0.702282
+      },
+      {
+        "t": 260.058957,
+        "period": 0.468934,
+        "confidence": 0.710069
+      },
+      {
+        "t": 264.059864,
+        "period": 0.468934,
+        "confidence": 0.638627
+      },
+      {
+        "t": 268.060771,
+        "period": 0.508844,
+        "confidence": 0.260355
+      },
+      {
+        "t": 272.061678,
+        "period": 0.468934,
+        "confidence": 0.582415
+      },
+      {
+        "t": 276.062585,
+        "period": 0.468934,
+        "confidence": 0.829358
+      },
+      {
+        "t": 280.063492,
+        "period": 0.468934,
+        "confidence": 0.84415
+      },
+      {
+        "t": 284.064399,
+        "period": 0.468934,
+        "confidence": 0.829395
+      },
+      {
+        "t": 288.065306,
+        "period": 0.468934,
+        "confidence": 0.860473
+      },
+      {
+        "t": 292.066213,
+        "period": 0.478912,
+        "confidence": 0.41285
+      },
+      {
+        "t": 296.06712,
+        "period": 0.40907,
+        "confidence": 0.347322
+      },
+      {
+        "t": 300.068027,
+        "period": 0.538776,
+        "confidence": 0.357741
+      },
+      {
+        "t": 304.068934,
+        "period": 0.339229,
+        "confidence": 0.681508
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "go",
+      "t": 30.017546319727977,
+      "level": 0.07261496782302856,
+      "band": 0.045345010076712204,
+      "local": 0.06868783825096945,
+      "sample": 0.21303526291327576,
+      "sampleBand": 0.16185032962233045,
+      "mask": 1,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.028718757968691465,
+      "sampleBright": 0.08920366317033768,
+      "duration": 0.16,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "slideStart",
+      "t": 30.11927731972785,
+      "level": 0.204084113240242,
+      "band": 0.059228232651549015,
+      "local": 0.08488027489750136,
+      "sample": 0.17233659131102905,
+      "sampleBand": 0.1284805016222537,
+      "mask": 0.9279988370891671,
+      "active": 0.1,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.032592983350988675,
+      "sampleBright": 0.03405219316482544,
+      "duration": 0.13,
+      "voices": 2,
+      "bass": null
+    },
+    {
+      "kind": "sustain",
+      "t": 30.596244319727944,
+      "level": 0.02167091891169548,
+      "band": 0.0501972526319581,
+      "local": 0.0680251789012571,
+      "sample": 0.22999304349104358,
+      "sampleBand": 0.16662482794670014,
+      "mask": 1,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.012899829756333029,
+      "sampleBright": 0.037186991423368454,
+      "duration": 0.065,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "wide",
+      "t": 30.732371319727747,
+      "level": 0.09819904714822769,
+      "band": 0.03885864436587749,
+      "local": 0.05398322589975673,
+      "sample": 0.21526994260874752,
+      "sampleBand": 0.15901683053857135,
+      "mask": 0.9526357597458871,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.012112692962805574,
+      "sampleBright": 0.03985242173075676,
+      "duration": 0.13503125,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "slide",
+      "t": 30.874575319727917,
+      "level": 0.07687748223543167,
+      "band": 0.027944591939449308,
+      "local": 0.053969287872314455,
+      "sample": 0.1707537418171812,
+      "sampleBand": 0.1273320550791054,
+      "mask": 0.92,
+      "active": 0.1,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.01228993197703853,
+      "sampleBright": 0.032226283103227615,
+      "duration": 0.1,
+      "voices": 2,
+      "bass": null
+    },
+    {
+      "kind": "hold",
+      "t": 31.010226757369615,
+      "level": 0.32041946053504944,
+      "band": 0.0858912645030324,
+      "local": 0.19615511024822874,
+      "sample": 0.229992988341017,
+      "sampleBand": 0.16545870689798,
+      "mask": 0.92,
+      "active": 0.1,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.017014412942623305,
+      "sampleBright": 0.03769315406680107,
+      "duration": 0.13503125,
+      "voices": 2,
+      "bass": null
+    },
+    {
+      "kind": "holdEnd",
+      "t": 31.47959131972798,
+      "level": 0.07449176162481308,
+      "band": 0.03246830529026515,
+      "local": 0.06610968249692711,
+      "sample": 0.2139136664140152,
+      "sampleBand": 0.15801744143658908,
+      "mask": 0.92,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.007059393017232483,
+      "sampleBright": 0.03766549378633499,
+      "duration": 0.1,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "slideStart",
+      "t": 31.604160319727853,
+      "level": 0.14157798886299133,
+      "band": 0.028215572584603776,
+      "local": 0.05699283916429998,
+      "sample": 0.17233659131102905,
+      "sampleBand": 0.1284805016222537,
+      "mask": 0.92,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.006134623955670785,
+      "sampleBright": 0.03405219316482544,
+      "duration": 0.13,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "sustain",
+      "t": 32.00428131972793,
+      "level": 0.019452787935733795,
+      "band": 0.03179447874355908,
+      "local": 0.053969287872314455,
+      "sample": 0.22999304349104358,
+      "sampleBand": 0.16662482794670014,
+      "mask": 1,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.016457122325779817,
+      "sampleBright": 0.037186991423368454,
+      "duration": 0.065,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "sustain",
+      "t": 32.50449131972789,
+      "level": 0.022442586719989777,
+      "band": 0.027944591939449308,
+      "local": 0.053969287872314455,
+      "sample": 0.19361905067803534,
+      "sampleBand": 0.14436675077577504,
+      "mask": 1,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.006,
+      "sampleBright": 0.03489181026816368,
+      "duration": 0.065,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "slide",
+      "t": 32.979682319727985,
+      "level": 0.08298230916261673,
+      "band": 0.03838159384846757,
+      "local": 0.053969287872314455,
+      "sample": 0.1707537418171812,
+      "sampleBand": 0.1273320550791054,
+      "mask": 0.9393829531587404,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.009371819017788536,
+      "sampleBright": 0.032226283103227615,
+      "duration": 0.1,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "wide",
+      "t": 33.47716331972807,
+      "level": 0.09242817759513855,
+      "band": 0.0374403335411516,
+      "local": 0.05461911165539585,
+      "sample": 0.229992988341017,
+      "sampleBand": 0.16545870689798,
+      "mask": 0.938836544126618,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.007692585110376187,
+      "sampleBright": 0.03769315406680107,
+      "duration": 0.13503125,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "wide",
+      "t": 33.88695731972794,
+      "level": 0.17239134013652802,
+      "band": 0.07134166423218011,
+      "local": 0.09312440723025103,
+      "sample": 0.21526994260874752,
+      "sampleBand": 0.15901683053857135,
+      "mask": 0.9919961041708473,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.028062800446152492,
+      "sampleBright": 0.03985242173075676,
+      "duration": 0.13503125,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "slideStart",
+      "t": 34.142088319727975,
+      "level": 0.21993552148342133,
+      "band": 0.06585470770334785,
+      "local": 0.09041609161303514,
+      "sample": 0.17233659131102905,
+      "sampleBand": 0.1284805016222537,
+      "mask": 0.9542229271345927,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.01816030212028403,
+      "sampleBright": 0.03405219316482544,
+      "duration": 0.13,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "sustain",
+      "t": 34.44225931972793,
+      "level": 0.03239966928958893,
+      "band": 0.07943532843947734,
+      "local": 0.10165060418853235,
+      "sample": 0.22999304349104358,
+      "sampleBand": 0.16662482794670014,
+      "mask": 1,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.025057546154852613,
+      "sampleBright": 0.037186991423368454,
+      "duration": 0.065,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "hold",
+      "t": 34.894650319727845,
+      "level": 0.23754659295082092,
+      "band": 0.0510288637365686,
+      "local": 0.1414658937155333,
+      "sample": 0.21526994260874752,
+      "sampleBand": 0.15901683053857135,
+      "mask": 0.92,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.01030040352719639,
+      "sampleBright": 0.03985242173075676,
+      "duration": 0.13503125,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "sustain",
+      "t": 34.89625031972794,
+      "level": 0.02769244648516178,
+      "band": 0.05041469831123234,
+      "local": 0.14016208764894456,
+      "sample": 0.1688109164358852,
+      "sampleBand": 0.12603846043414857,
+      "mask": 1,
+      "active": 1,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.01025048748331589,
+      "sampleBright": 0.03203483298420906,
+      "duration": 0.065,
+      "voices": 2,
+      "bass": null
+    },
+    {
+      "kind": "holdEnd",
+      "t": 35.53907331972789,
+      "level": 0.06088485196232796,
+      "band": 0.035418254614492224,
+      "local": 0.053969287872314455,
+      "sample": 0.22999281909361424,
+      "sampleBand": 0.1654497470925897,
+      "mask": 0.92,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.008150956949670664,
+      "sampleBright": 0.03618096560239792,
+      "duration": 0.1,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "slide",
+      "t": 35.816647319728055,
+      "level": 0.061490222811698914,
+      "band": 0.027944591939449308,
+      "local": 0.053969287872314455,
+      "sample": 0.2139136664140152,
+      "sampleBand": 0.15801744143658908,
+      "mask": 0.92,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.009869945770668034,
+      "sampleBright": 0.03766549378633499,
+      "duration": 0.1,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "chord",
+      "t": 37.231527319727896,
+      "level": 0.2503013014793396,
+      "band": 0.06438156988468258,
+      "local": 0.08604543390344062,
+      "sample": 0.17233659131102905,
+      "sampleBand": 0.1284805016222537,
+      "mask": 0.9710689352394377,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.018938081524975954,
+      "sampleBright": 0.03405219316482544,
+      "duration": 0.13,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "slideStart",
+      "t": 37.45514931972803,
+      "level": 0.23255057632923126,
+      "band": 0.09722909320359403,
+      "local": 0.12350190250512874,
+      "sample": 0.229992988341017,
+      "sampleBand": 0.16545870689798,
+      "mask": 1.0272422376211487,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.036017304483402714,
+      "sampleBright": 0.03769315406680107,
+      "duration": 0.13503125,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "hold",
+      "t": 37.667887319728024,
+      "level": 0.26962506771087646,
+      "band": 0.10685836318942646,
+      "local": 0.13480534823989307,
+      "sample": 0.21526994260874752,
+      "sampleBand": 0.15901683053857135,
+      "mask": 1.0142477632240448,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.03849793558149392,
+      "sampleBright": 0.03985242173075676,
+      "duration": 0.13503125,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "sustain",
+      "t": 37.70733031972794,
+      "level": 0.03276826813817024,
+      "band": 0.10770519094500594,
+      "local": 0.135170867745908,
+      "sample": 0.1688109164358852,
+      "sampleBand": 0.12603846043414857,
+      "mask": 1,
+      "active": 0.4,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.0379013306962638,
+      "sampleBright": 0.03203483298420906,
+      "duration": 0.065,
+      "voices": 2,
+      "bass": null
+    },
+    {
+      "kind": "holdEnd",
+      "t": 38.157245319728005,
+      "level": 0.10251209884881973,
+      "band": 0.06575379810144873,
+      "local": 0.08755992428553873,
+      "sample": 0.22999281909361424,
+      "sampleBand": 0.1654497470925897,
+      "mask": 0.9962270245009961,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.016008344535812156,
+      "sampleBright": 0.03618096560239792,
+      "duration": 0.1,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "slide",
+      "t": 38.157445319727955,
+      "level": 0.10614733397960663,
+      "band": 0.06569402983448784,
+      "local": 0.08748023828461554,
+      "sample": 0.2139136664140152,
+      "sampleBand": 0.15801744143658908,
+      "mask": 0.9792060754286859,
+      "active": 1,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.015993985745224402,
+      "sampleBright": 0.03766549378633499,
+      "duration": 0.1,
+      "voices": 2,
+      "bass": null
+    },
+    {
+      "kind": "accent",
+      "t": 38.36760431972788,
+      "level": 0.11294975131750107,
+      "band": 0.027944591939449308,
+      "local": 0.053969287872314455,
+      "sample": 0.17233659131102905,
+      "sampleBand": 0.1284805016222537,
+      "mask": 0.92,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.012974785046656891,
+      "sampleBright": 0.03405219316482544,
+      "duration": 0.13,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "slideStart",
+      "t": 38.70715131972785,
+      "level": 0.23749464750289917,
+      "band": 0.06412010382376646,
+      "local": 0.14514266707857468,
+      "sample": 0.229992988341017,
+      "sampleBand": 0.16545870689798,
+      "mask": 0.92,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.012857863610953271,
+      "sampleBright": 0.03769315406680107,
+      "duration": 0.13503125,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "hold",
+      "t": 38.989183673469384,
+      "level": 0.12589319050312042,
+      "band": 0.03863781584160677,
+      "local": 0.06886930844309407,
+      "sample": 0.21526994260874752,
+      "sampleBand": 0.15901683053857135,
+      "mask": 0.92,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.021661099514030665,
+      "sampleBright": 0.03985242173075676,
+      "duration": 0.13503125,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "sustain",
+      "t": 39.15897331972803,
+      "level": 0.027648113667964935,
+      "band": 0.039952400754479936,
+      "local": 0.06359635282338935,
+      "sample": 0.1688109164358852,
+      "sampleBand": 0.12603846043414857,
+      "mask": 1,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.011843288291045934,
+      "sampleBright": 0.03203483298420906,
+      "duration": 0.065,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "holdEnd",
+      "t": 39.51507031972789,
+      "level": 0.08814983069896698,
+      "band": 0.054538972056879347,
+      "local": 0.0763750518927245,
+      "sample": 0.22999281909361424,
+      "sampleBand": 0.1654497470925897,
+      "mask": 0.9641604102665295,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.0267156727427831,
+      "sampleBright": 0.03618096560239792,
+      "duration": 0.1,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "sustain",
+      "t": 39.576002319727884,
+      "level": 0.022489283233880997,
+      "band": 0.028280258506313084,
+      "local": 0.053969287872314455,
+      "sample": 0.19361905067803534,
+      "sampleBand": 0.14436675077577504,
+      "mask": 1,
+      "active": 0.1,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.01206886126203819,
+      "sampleBright": 0.03489181026816368,
+      "duration": 0.065,
+      "voices": 2,
+      "bass": null
+    },
+    {
+      "kind": "slide",
+      "t": 40.059263319728075,
+      "level": 0.07687748223543167,
+      "band": 0.027944591939449308,
+      "local": 0.053969287872314455,
+      "sample": 0.1707537418171812,
+      "sampleBand": 0.1273320550791054,
+      "mask": 0.92,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.010427796372284437,
+      "sampleBright": 0.032226283103227615,
+      "duration": 0.1,
+      "voices": 1,
+      "bass": null
+    },
+    {
+      "kind": "accent",
+      "t": 40.88800131972789,
+      "level": 0.08528794348239899,
+      "band": 0.027944591939449308,
+      "local": 0.053969287872314455,
+      "sample": 0.229992988341017,
+      "sampleBand": 0.16545870689798,
+      "mask": 0.92,
+      "active": 0,
+      "density": 1,
+      "rapid": false,
+      "style": "tom",
+      "musicBright": 0.018252661774791276,
+      "sampleBright": 0.03769315406680107,
+      "duration": 0.13503125,
+      "voices": 1,
+      "bass": null
+    }
+  ],
+  "recordUnchanged": true,
+  "coinsUnchanged": true,
+  "pauseBefore": {
+    "view": "pause",
+    "selected": "story:between643",
+    "diff": 1,
+    "notes": 171,
+    "score": 0,
+    "counts": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "clock": 3.4116879115645737,
+    "records": {
+      "preserved": {
+        "score": 500000,
+        "plays": 2
+      }
+    },
+    "progress": {
+      "played": 0,
+      "fc": 0,
+      "ap": 0,
+      "total": 170
+    },
+    "storageOK": true,
+    "playing": false,
+    "preview": false,
+    "previewTime": null,
+    "previewOffset": 0,
+    "menuReady": false,
+    "calibration": null,
+    "offset": 0,
+    "fx": 2,
+    "comfort": 1,
+    "feedbackVoices": 0,
+    "volume": 78,
+    "se": 90,
+    "musicGain": null,
+    "feedbackGain": null,
+    "soundStyle": "tom",
+    "lesson": false,
+    "confidence": 0.5626093760093717,
+    "period": 0.4689342403628118,
+    "sections": [
+      {
+        "t": 0,
+        "period": 0.768254,
+        "confidence": 0.281099
+      },
+      {
+        "t": 4.000907,
+        "period": 0.488889,
+        "confidence": 0.32537
+      },
+      {
+        "t": 8.001814,
+        "period": 0.349206,
+        "confidence": 0.442459
+      },
+      {
+        "t": 12.002721,
+        "period": 0.608617,
+        "confidence": 0.392273
+      },
+      {
+        "t": 16.003628,
+        "period": 0.478912,
+        "confidence": 0.442099
+      },
+      {
+        "t": 20.004535,
+        "period": 0.488889,
+        "confidence": 0.294447
+      },
+      {
+        "t": 24.005442,
+        "period": 0.728345,
+        "confidence": 0.346366
+      },
+      {
+        "t": 28.006349,
+        "period": 0.468934,
+        "confidence": 0.346258
+      },
+      {
+        "t": 32.007256,
+        "period": 0.478912,
+        "confidence": 0.491642
+      },
+      {
+        "t": 36.008163,
+        "period": 0.468934,
+        "confidence": 0.345385
+      },
+      {
+        "t": 40.00907,
+        "period": 0.618594,
+        "confidence": 0.257666
+      },
+      {
+        "t": 44.009977,
+        "period": 0.468934,
+        "confidence": 0.366174
+      },
+      {
+        "t": 48.010884,
+        "period": 0.468934,
+        "confidence": 0.509753
+      },
+      {
+        "t": 52.011791,
+        "period": 0.468934,
+        "confidence": 0.480448
+      },
+      {
+        "t": 56.012698,
+        "period": 0.468934,
+        "confidence": 0.455922
+      },
+      {
+        "t": 60.013605,
+        "period": 0.468934,
+        "confidence": 0.296725
+      },
+      {
+        "t": 64.014512,
+        "period": 0.478912,
+        "confidence": 0.399774
+      },
+      {
+        "t": 68.01542,
+        "period": 0.468934,
+        "confidence": 0.525931
+      },
+      {
+        "t": 72.016327,
+        "period": 0.468934,
+        "confidence": 0.620857
+      },
+      {
+        "t": 76.017234,
+        "period": 0.468934,
+        "confidence": 0.581341
+      },
+      {
+        "t": 80.018141,
+        "period": 0.468934,
+        "confidence": 0.611422
+      },
+      {
+        "t": 84.019048,
+        "period": 0.468934,
+        "confidence": 0.597084
+      },
+      {
+        "t": 88.019955,
+        "period": 0.478912,
+        "confidence": 0.456226
+      },
+      {
+        "t": 92.020862,
+        "period": 0.468934,
+        "confidence": 0.463022
+      },
+      {
+        "t": 96.021769,
+        "period": 0.468934,
+        "confidence": 0.563994
+      },
+      {
+        "t": 100.022676,
+        "period": 0.468934,
+        "confidence": 0.669495
+      },
+      {
+        "t": 104.023583,
+        "period": 0.468934,
+        "confidence": 0.652284
+      },
+      {
+        "t": 108.02449,
+        "period": 0.468934,
+        "confidence": 0.661458
+      },
+      {
+        "t": 112.025397,
+        "period": 0.468934,
+        "confidence": 0.667532
+      },
+      {
+        "t": 116.026304,
+        "period": 0.468934,
+        "confidence": 0.533803
+      },
+      {
+        "t": 120.027211,
+        "period": 0.70839,
+        "confidence": 0.366235
+      },
+      {
+        "t": 124.028118,
+        "period": 0.468934,
+        "confidence": 0.339206
+      },
+      {
+        "t": 128.029025,
+        "period": 0.468934,
+        "confidence": 0.460783
+      },
+      {
+        "t": 132.029932,
+        "period": 0.468934,
+        "confidence": 0.559197
+      },
+      {
+        "t": 136.030839,
+        "period": 0.468934,
+        "confidence": 0.516445
+      },
+      {
+        "t": 140.031746,
+        "period": 0.468934,
+        "confidence": 0.530781
+      },
+      {
+        "t": 144.032653,
+        "period": 0.468934,
+        "confidence": 0.529058
+      },
+      {
+        "t": 148.03356,
+        "period": 0.468934,
+        "confidence": 0.661481
+      },
+      {
+        "t": 152.034467,
+        "period": 0.468934,
+        "confidence": 0.61365
+      },
+      {
+        "t": 156.035374,
+        "period": 0.468934,
+        "confidence": 0.573235
+      },
+      {
+        "t": 160.036281,
+        "period": 0.468934,
+        "confidence": 0.599411
+      },
+      {
+        "t": 164.037188,
+        "period": 0.468934,
+        "confidence": 0.498567
+      },
+      {
+        "t": 168.038095,
+        "period": 0.468934,
+        "confidence": 0.483694
+      },
+      {
+        "t": 172.039002,
+        "period": 0.468934,
+        "confidence": 0.636137
+      },
+      {
+        "t": 176.039909,
+        "period": 0.468934,
+        "confidence": 0.671218
+      },
+      {
+        "t": 180.040816,
+        "period": 0.468934,
+        "confidence": 0.615551
+      },
+      {
+        "t": 184.041723,
+        "period": 0.468934,
+        "confidence": 0.589877
+      },
+      {
+        "t": 188.04263,
+        "period": 0.468934,
+        "confidence": 0.640444
+      },
+      {
+        "t": 192.043537,
+        "period": 0.468934,
+        "confidence": 0.584563
+      },
+      {
+        "t": 196.044444,
+        "period": 0.468934,
+        "confidence": 0.586945
+      },
+      {
+        "t": 200.045351,
+        "period": 0.468934,
+        "confidence": 0.805481
+      },
+      {
+        "t": 204.046259,
+        "period": 0.468934,
+        "confidence": 0.784511
+      },
+      {
+        "t": 208.047166,
+        "period": 0.468934,
+        "confidence": 0.761341
+      },
+      {
+        "t": 212.048073,
+        "period": 0.468934,
+        "confidence": 0.75672
+      },
+      {
+        "t": 216.04898,
+        "period": 0.468934,
+        "confidence": 0.843254
+      },
+      {
+        "t": 220.049887,
+        "period": 0.468934,
+        "confidence": 0.738698
+      },
+      {
+        "t": 224.050794,
+        "period": 0.468934,
+        "confidence": 0.691413
+      },
+      {
+        "t": 228.051701,
+        "period": 0.468934,
+        "confidence": 0.417803
+      },
+      {
+        "t": 232.052608,
+        "period": 0.518821,
+        "confidence": 0.467896
+      },
+      {
+        "t": 236.053515,
+        "period": 0.508844,
+        "confidence": 0.330861
+      },
+      {
+        "t": 240.054422,
+        "period": 0.468934,
+        "confidence": 0.357421
+      },
+      {
+        "t": 244.055329,
+        "period": 0.468934,
+        "confidence": 0.537531
+      },
+      {
+        "t": 248.056236,
+        "period": 0.468934,
+        "confidence": 0.666819
+      },
+      {
+        "t": 252.057143,
+        "period": 0.468934,
+        "confidence": 0.730823
+      },
+      {
+        "t": 256.05805,
+        "period": 0.468934,
+        "confidence": 0.702282
+      },
+      {
+        "t": 260.058957,
+        "period": 0.468934,
+        "confidence": 0.710069
+      },
+      {
+        "t": 264.059864,
+        "period": 0.468934,
+        "confidence": 0.638627
+      },
+      {
+        "t": 268.060771,
+        "period": 0.508844,
+        "confidence": 0.260355
+      },
+      {
+        "t": 272.061678,
+        "period": 0.468934,
+        "confidence": 0.582415
+      },
+      {
+        "t": 276.062585,
+        "period": 0.468934,
+        "confidence": 0.829358
+      },
+      {
+        "t": 280.063492,
+        "period": 0.468934,
+        "confidence": 0.84415
+      },
+      {
+        "t": 284.064399,
+        "period": 0.468934,
+        "confidence": 0.829395
+      },
+      {
+        "t": 288.065306,
+        "period": 0.468934,
+        "confidence": 0.860473
+      },
+      {
+        "t": 292.066213,
+        "period": 0.478912,
+        "confidence": 0.41285
+      },
+      {
+        "t": 296.06712,
+        "period": 0.40907,
+        "confidence": 0.347322
+      },
+      {
+        "t": 300.068027,
+        "period": 0.538776,
+        "confidence": 0.357741
+      },
+      {
+        "t": 304.068934,
+        "period": 0.339229,
+        "confidence": 0.681508
+      }
+    ]
+  },
+  "pauseAfter": {
+    "view": "pause",
+    "selected": "story:between643",
+    "diff": 1,
+    "notes": 171,
+    "score": 0,
+    "counts": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "clock": 3.4116879115645737,
+    "records": {
+      "preserved": {
+        "score": 500000,
+        "plays": 2
+      }
+    },
+    "progress": {
+      "played": 0,
+      "fc": 0,
+      "ap": 0,
+      "total": 170
+    },
+    "storageOK": true,
+    "playing": false,
+    "preview": false,
+    "previewTime": null,
+    "previewOffset": 0,
+    "menuReady": false,
+    "calibration": null,
+    "offset": 0,
+    "fx": 2,
+    "comfort": 1,
+    "feedbackVoices": 0,
+    "volume": 78,
+    "se": 90,
+    "musicGain": null,
+    "feedbackGain": null,
+    "soundStyle": "body",
+    "lesson": false,
+    "confidence": 0.5626093760093717,
+    "period": 0.4689342403628118,
+    "sections": [
+      {
+        "t": 0,
+        "period": 0.768254,
+        "confidence": 0.281099
+      },
+      {
+        "t": 4.000907,
+        "period": 0.488889,
+        "confidence": 0.32537
+      },
+      {
+        "t": 8.001814,
+        "period": 0.349206,
+        "confidence": 0.442459
+      },
+      {
+        "t": 12.002721,
+        "period": 0.608617,
+        "confidence": 0.392273
+      },
+      {
+        "t": 16.003628,
+        "period": 0.478912,
+        "confidence": 0.442099
+      },
+      {
+        "t": 20.004535,
+        "period": 0.488889,
+        "confidence": 0.294447
+      },
+      {
+        "t": 24.005442,
+        "period": 0.728345,
+        "confidence": 0.346366
+      },
+      {
+        "t": 28.006349,
+        "period": 0.468934,
+        "confidence": 0.346258
+      },
+      {
+        "t": 32.007256,
+        "period": 0.478912,
+        "confidence": 0.491642
+      },
+      {
+        "t": 36.008163,
+        "period": 0.468934,
+        "confidence": 0.345385
+      },
+      {
+        "t": 40.00907,
+        "period": 0.618594,
+        "confidence": 0.257666
+      },
+      {
+        "t": 44.009977,
+        "period": 0.468934,
+        "confidence": 0.366174
+      },
+      {
+        "t": 48.010884,
+        "period": 0.468934,
+        "confidence": 0.509753
+      },
+      {
+        "t": 52.011791,
+        "period": 0.468934,
+        "confidence": 0.480448
+      },
+      {
+        "t": 56.012698,
+        "period": 0.468934,
+        "confidence": 0.455922
+      },
+      {
+        "t": 60.013605,
+        "period": 0.468934,
+        "confidence": 0.296725
+      },
+      {
+        "t": 64.014512,
+        "period": 0.478912,
+        "confidence": 0.399774
+      },
+      {
+        "t": 68.01542,
+        "period": 0.468934,
+        "confidence": 0.525931
+      },
+      {
+        "t": 72.016327,
+        "period": 0.468934,
+        "confidence": 0.620857
+      },
+      {
+        "t": 76.017234,
+        "period": 0.468934,
+        "confidence": 0.581341
+      },
+      {
+        "t": 80.018141,
+        "period": 0.468934,
+        "confidence": 0.611422
+      },
+      {
+        "t": 84.019048,
+        "period": 0.468934,
+        "confidence": 0.597084
+      },
+      {
+        "t": 88.019955,
+        "period": 0.478912,
+        "confidence": 0.456226
+      },
+      {
+        "t": 92.020862,
+        "period": 0.468934,
+        "confidence": 0.463022
+      },
+      {
+        "t": 96.021769,
+        "period": 0.468934,
+        "confidence": 0.563994
+      },
+      {
+        "t": 100.022676,
+        "period": 0.468934,
+        "confidence": 0.669495
+      },
+      {
+        "t": 104.023583,
+        "period": 0.468934,
+        "confidence": 0.652284
+      },
+      {
+        "t": 108.02449,
+        "period": 0.468934,
+        "confidence": 0.661458
+      },
+      {
+        "t": 112.025397,
+        "period": 0.468934,
+        "confidence": 0.667532
+      },
+      {
+        "t": 116.026304,
+        "period": 0.468934,
+        "confidence": 0.533803
+      },
+      {
+        "t": 120.027211,
+        "period": 0.70839,
+        "confidence": 0.366235
+      },
+      {
+        "t": 124.028118,
+        "period": 0.468934,
+        "confidence": 0.339206
+      },
+      {
+        "t": 128.029025,
+        "period": 0.468934,
+        "confidence": 0.460783
+      },
+      {
+        "t": 132.029932,
+        "period": 0.468934,
+        "confidence": 0.559197
+      },
+      {
+        "t": 136.030839,
+        "period": 0.468934,
+        "confidence": 0.516445
+      },
+      {
+        "t": 140.031746,
+        "period": 0.468934,
+        "confidence": 0.530781
+      },
+      {
+        "t": 144.032653,
+        "period": 0.468934,
+        "confidence": 0.529058
+      },
+      {
+        "t": 148.03356,
+        "period": 0.468934,
+        "confidence": 0.661481
+      },
+      {
+        "t": 152.034467,
+        "period": 0.468934,
+        "confidence": 0.61365
+      },
+      {
+        "t": 156.035374,
+        "period": 0.468934,
+        "confidence": 0.573235
+      },
+      {
+        "t": 160.036281,
+        "period": 0.468934,
+        "confidence": 0.599411
+      },
+      {
+        "t": 164.037188,
+        "period": 0.468934,
+        "confidence": 0.498567
+      },
+      {
+        "t": 168.038095,
+        "period": 0.468934,
+        "confidence": 0.483694
+      },
+      {
+        "t": 172.039002,
+        "period": 0.468934,
+        "confidence": 0.636137
+      },
+      {
+        "t": 176.039909,
+        "period": 0.468934,
+        "confidence": 0.671218
+      },
+      {
+        "t": 180.040816,
+        "period": 0.468934,
+        "confidence": 0.615551
+      },
+      {
+        "t": 184.041723,
+        "period": 0.468934,
+        "confidence": 0.589877
+      },
+      {
+        "t": 188.04263,
+        "period": 0.468934,
+        "confidence": 0.640444
+      },
+      {
+        "t": 192.043537,
+        "period": 0.468934,
+        "confidence": 0.584563
+      },
+      {
+        "t": 196.044444,
+        "period": 0.468934,
+        "confidence": 0.586945
+      },
+      {
+        "t": 200.045351,
+        "period": 0.468934,
+        "confidence": 0.805481
+      },
+      {
+        "t": 204.046259,
+        "period": 0.468934,
+        "confidence": 0.784511
+      },
+      {
+        "t": 208.047166,
+        "period": 0.468934,
+        "confidence": 0.761341
+      },
+      {
+        "t": 212.048073,
+        "period": 0.468934,
+        "confidence": 0.75672
+      },
+      {
+        "t": 216.04898,
+        "period": 0.468934,
+        "confidence": 0.843254
+      },
+      {
+        "t": 220.049887,
+        "period": 0.468934,
+        "confidence": 0.738698
+      },
+      {
+        "t": 224.050794,
+        "period": 0.468934,
+        "confidence": 0.691413
+      },
+      {
+        "t": 228.051701,
+        "period": 0.468934,
+        "confidence": 0.417803
+      },
+      {
+        "t": 232.052608,
+        "period": 0.518821,
+        "confidence": 0.467896
+      },
+      {
+        "t": 236.053515,
+        "period": 0.508844,
+        "confidence": 0.330861
+      },
+      {
+        "t": 240.054422,
+        "period": 0.468934,
+        "confidence": 0.357421
+      },
+      {
+        "t": 244.055329,
+        "period": 0.468934,
+        "confidence": 0.537531
+      },
+      {
+        "t": 248.056236,
+        "period": 0.468934,
+        "confidence": 0.666819
+      },
+      {
+        "t": 252.057143,
+        "period": 0.468934,
+        "confidence": 0.730823
+      },
+      {
+        "t": 256.05805,
+        "period": 0.468934,
+        "confidence": 0.702282
+      },
+      {
+        "t": 260.058957,
+        "period": 0.468934,
+        "confidence": 0.710069
+      },
+      {
+        "t": 264.059864,
+        "period": 0.468934,
+        "confidence": 0.638627
+      },
+      {
+        "t": 268.060771,
+        "period": 0.508844,
+        "confidence": 0.260355
+      },
+      {
+        "t": 272.061678,
+        "period": 0.468934,
+        "confidence": 0.582415
+      },
+      {
+        "t": 276.062585,
+        "period": 0.468934,
+        "confidence": 0.829358
+      },
+      {
+        "t": 280.063492,
+        "period": 0.468934,
+        "confidence": 0.84415
+      },
+      {
+        "t": 284.064399,
+        "period": 0.468934,
+        "confidence": 0.829395
+      },
+      {
+        "t": 288.065306,
+        "period": 0.468934,
+        "confidence": 0.860473
+      },
+      {
+        "t": 292.066213,
+        "period": 0.478912,
+        "confidence": 0.41285
+      },
+      {
+        "t": 296.06712,
+        "period": 0.40907,
+        "confidence": 0.347322
+      },
+      {
+        "t": 300.068027,
+        "period": 0.538776,
+        "confidence": 0.357741
+      },
+      {
+        "t": 304.068934,
+        "period": 0.339229,
+        "confidence": 0.681508
+      }
+    ]
+  },
+  "resumed": {
+    "view": "play",
+    "selected": "story:between643",
+    "diff": 1,
+    "notes": 171,
+    "score": 0,
+    "counts": [
+      0,
+      0,
+      0,
+      0,
+      7
+    ],
+    "clock": 5.193764639455733,
+    "records": {
+      "preserved": {
+        "score": 500000,
+        "plays": 2
+      }
+    },
+    "progress": {
+      "played": 0,
+      "fc": 0,
+      "ap": 0,
+      "total": 170
+    },
+    "storageOK": true,
+    "playing": true,
+    "preview": false,
+    "previewTime": null,
+    "previewOffset": 0,
+    "menuReady": false,
+    "calibration": null,
+    "offset": 0,
+    "fx": 2,
+    "comfort": 1,
+    "feedbackVoices": 0,
+    "volume": 78,
+    "se": 90,
+    "musicGain": 0.6240000128746033,
+    "feedbackGain": 0.9800000190734863,
+    "soundStyle": "body",
+    "lesson": false,
+    "confidence": 0.5626093760093717,
+    "period": 0.4689342403628118,
+    "sections": [
+      {
+        "t": 0,
+        "period": 0.768254,
+        "confidence": 0.281099
+      },
+      {
+        "t": 4.000907,
+        "period": 0.488889,
+        "confidence": 0.32537
+      },
+      {
+        "t": 8.001814,
+        "period": 0.349206,
+        "confidence": 0.442459
+      },
+      {
+        "t": 12.002721,
+        "period": 0.608617,
+        "confidence": 0.392273
+      },
+      {
+        "t": 16.003628,
+        "period": 0.478912,
+        "confidence": 0.442099
+      },
+      {
+        "t": 20.004535,
+        "period": 0.488889,
+        "confidence": 0.294447
+      },
+      {
+        "t": 24.005442,
+        "period": 0.728345,
+        "confidence": 0.346366
+      },
+      {
+        "t": 28.006349,
+        "period": 0.468934,
+        "confidence": 0.346258
+      },
+      {
+        "t": 32.007256,
+        "period": 0.478912,
+        "confidence": 0.491642
+      },
+      {
+        "t": 36.008163,
+        "period": 0.468934,
+        "confidence": 0.345385
+      },
+      {
+        "t": 40.00907,
+        "period": 0.618594,
+        "confidence": 0.257666
+      },
+      {
+        "t": 44.009977,
+        "period": 0.468934,
+        "confidence": 0.366174
+      },
+      {
+        "t": 48.010884,
+        "period": 0.468934,
+        "confidence": 0.509753
+      },
+      {
+        "t": 52.011791,
+        "period": 0.468934,
+        "confidence": 0.480448
+      },
+      {
+        "t": 56.012698,
+        "period": 0.468934,
+        "confidence": 0.455922
+      },
+      {
+        "t": 60.013605,
+        "period": 0.468934,
+        "confidence": 0.296725
+      },
+      {
+        "t": 64.014512,
+        "period": 0.478912,
+        "confidence": 0.399774
+      },
+      {
+        "t": 68.01542,
+        "period": 0.468934,
+        "confidence": 0.525931
+      },
+      {
+        "t": 72.016327,
+        "period": 0.468934,
+        "confidence": 0.620857
+      },
+      {
+        "t": 76.017234,
+        "period": 0.468934,
+        "confidence": 0.581341
+      },
+      {
+        "t": 80.018141,
+        "period": 0.468934,
+        "confidence": 0.611422
+      },
+      {
+        "t": 84.019048,
+        "period": 0.468934,
+        "confidence": 0.597084
+      },
+      {
+        "t": 88.019955,
+        "period": 0.478912,
+        "confidence": 0.456226
+      },
+      {
+        "t": 92.020862,
+        "period": 0.468934,
+        "confidence": 0.463022
+      },
+      {
+        "t": 96.021769,
+        "period": 0.468934,
+        "confidence": 0.563994
+      },
+      {
+        "t": 100.022676,
+        "period": 0.468934,
+        "confidence": 0.669495
+      },
+      {
+        "t": 104.023583,
+        "period": 0.468934,
+        "confidence": 0.652284
+      },
+      {
+        "t": 108.02449,
+        "period": 0.468934,
+        "confidence": 0.661458
+      },
+      {
+        "t": 112.025397,
+        "period": 0.468934,
+        "confidence": 0.667532
+      },
+      {
+        "t": 116.026304,
+        "period": 0.468934,
+        "confidence": 0.533803
+      },
+      {
+        "t": 120.027211,
+        "period": 0.70839,
+        "confidence": 0.366235
+      },
+      {
+        "t": 124.028118,
+        "period": 0.468934,
+        "confidence": 0.339206
+      },
+      {
+        "t": 128.029025,
+        "period": 0.468934,
+        "confidence": 0.460783
+      },
+      {
+        "t": 132.029932,
+        "period": 0.468934,
+        "confidence": 0.559197
+      },
+      {
+        "t": 136.030839,
+        "period": 0.468934,
+        "confidence": 0.516445
+      },
+      {
+        "t": 140.031746,
+        "period": 0.468934,
+        "confidence": 0.530781
+      },
+      {
+        "t": 144.032653,
+        "period": 0.468934,
+        "confidence": 0.529058
+      },
+      {
+        "t": 148.03356,
+        "period": 0.468934,
+        "confidence": 0.661481
+      },
+      {
+        "t": 152.034467,
+        "period": 0.468934,
+        "confidence": 0.61365
+      },
+      {
+        "t": 156.035374,
+        "period": 0.468934,
+        "confidence": 0.573235
+      },
+      {
+        "t": 160.036281,
+        "period": 0.468934,
+        "confidence": 0.599411
+      },
+      {
+        "t": 164.037188,
+        "period": 0.468934,
+        "confidence": 0.498567
+      },
+      {
+        "t": 168.038095,
+        "period": 0.468934,
+        "confidence": 0.483694
+      },
+      {
+        "t": 172.039002,
+        "period": 0.468934,
+        "confidence": 0.636137
+      },
+      {
+        "t": 176.039909,
+        "period": 0.468934,
+        "confidence": 0.671218
+      },
+      {
+        "t": 180.040816,
+        "period": 0.468934,
+        "confidence": 0.615551
+      },
+      {
+        "t": 184.041723,
+        "period": 0.468934,
+        "confidence": 0.589877
+      },
+      {
+        "t": 188.04263,
+        "period": 0.468934,
+        "confidence": 0.640444
+      },
+      {
+        "t": 192.043537,
+        "period": 0.468934,
+        "confidence": 0.584563
+      },
+      {
+        "t": 196.044444,
+        "period": 0.468934,
+        "confidence": 0.586945
+      },
+      {
+        "t": 200.045351,
+        "period": 0.468934,
+        "confidence": 0.805481
+      },
+      {
+        "t": 204.046259,
+        "period": 0.468934,
+        "confidence": 0.784511
+      },
+      {
+        "t": 208.047166,
+        "period": 0.468934,
+        "confidence": 0.761341
+      },
+      {
+        "t": 212.048073,
+        "period": 0.468934,
+        "confidence": 0.75672
+      },
+      {
+        "t": 216.04898,
+        "period": 0.468934,
+        "confidence": 0.843254
+      },
+      {
+        "t": 220.049887,
+        "period": 0.468934,
+        "confidence": 0.738698
+      },
+      {
+        "t": 224.050794,
+        "period": 0.468934,
+        "confidence": 0.691413
+      },
+      {
+        "t": 228.051701,
+        "period": 0.468934,
+        "confidence": 0.417803
+      },
+      {
+        "t": 232.052608,
+        "period": 0.518821,
+        "confidence": 0.467896
+      },
+      {
+        "t": 236.053515,
+        "period": 0.508844,
+        "confidence": 0.330861
+      },
+      {
+        "t": 240.054422,
+        "period": 0.468934,
+        "confidence": 0.357421
+      },
+      {
+        "t": 244.055329,
+        "period": 0.468934,
+        "confidence": 0.537531
+      },
+      {
+        "t": 248.056236,
+        "period": 0.468934,
+        "confidence": 0.666819
+      },
+      {
+        "t": 252.057143,
+        "period": 0.468934,
+        "confidence": 0.730823
+      },
+      {
+        "t": 256.05805,
+        "period": 0.468934,
+        "confidence": 0.702282
+      },
+      {
+        "t": 260.058957,
+        "period": 0.468934,
+        "confidence": 0.710069
+      },
+      {
+        "t": 264.059864,
+        "period": 0.468934,
+        "confidence": 0.638627
+      },
+      {
+        "t": 268.060771,
+        "period": 0.508844,
+        "confidence": 0.260355
+      },
+      {
+        "t": 272.061678,
+        "period": 0.468934,
+        "confidence": 0.582415
+      },
+      {
+        "t": 276.062585,
+        "period": 0.468934,
+        "confidence": 0.829358
+      },
+      {
+        "t": 280.063492,
+        "period": 0.468934,
+        "confidence": 0.84415
+      },
+      {
+        "t": 284.064399,
+        "period": 0.468934,
+        "confidence": 0.829395
+      },
+      {
+        "t": 288.065306,
+        "period": 0.468934,
+        "confidence": 0.860473
+      },
+      {
+        "t": 292.066213,
+        "period": 0.478912,
+        "confidence": 0.41285
+      },
+      {
+        "t": 296.06712,
+        "period": 0.40907,
+        "confidence": 0.347322
+      },
+      {
+        "t": 300.068027,
+        "period": 0.538776,
+        "confidence": 0.357741
+      },
+      {
+        "t": 304.068934,
+        "period": 0.339229,
+        "confidence": 0.681508
+      }
+    ]
+  },
+  "errors": []
+}

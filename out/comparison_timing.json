@@ -1,0 +1,34 @@
+[
+  {
+    "style": "music",
+    "start_sec": 0.0
+  },
+  {
+    "style": "shimmer",
+    "start_sec": 8.6
+  },
+  {
+    "style": "kick",
+    "start_sec": 17.2
+  },
+  {
+    "style": "tom",
+    "start_sec": 25.799999999999997
+  },
+  {
+    "style": "bass",
+    "start_sec": 34.4
+  },
+  {
+    "style": "snare",
+    "start_sec": 43.0
+  },
+  {
+    "style": "layer",
+    "start_sec": 51.599999999999994
+  },
+  {
+    "style": "body",
+    "start_sec": 60.199999999999996
+  }
+]

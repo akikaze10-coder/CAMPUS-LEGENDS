@@ -1,0 +1,17 @@
+tracks 34
+source map {'bgm/between-the-lines.mp3': 'Between the Lines.mp3', 'bgm/the-room-exhales.mp3': 'The Room Exhales.mp3', 'bgm/17degrees.m4a': '17.2℃.mp3', 'bgm/beautiful-ending.m4a': 'きれいな結末を探して.mp3'}
+studio {'active': True, 'trial': False, 'events': [], 'start': 30, 'end': 42, 'paused': None}
+single 0
+shimmer [16, 0, 0, 0, 0] 31 []
+kick [16, 0, 0, 0, 0] 33 []
+tom [16, 0, 0, 0, 0] 32 []
+bass [16, 0, 0, 0, 0] 0 []
+snare [16, 0, 0, 0, 0] 32 []
+layer [16, 0, 0, 0, 0] 34 []
+body [16, 0, 0, 0, 0] 31 []
+pause before/after 32.50501829024944 32.50501829024944 [3, 0, 0, 0, 0] [3, 0, 0, 0, 0]
+resumed 34.573550689342596
+tracks 34
+source map {'bgm/between-the-lines.mp3': 'Between the Lines.mp3', 'bgm/the-room-exhales.mp3': 'The Room Exhales.mp3', 'bgm/17degrees.m4a': '17.2℃.mp3', 'bgm/beautiful-ending.m4a': 'きれいな結末を探して.mp3'}
+studio {'active': True, 'trial': False, 'events': [], 'lastResult': None, 'start': 30, 'end': 42, 'paused': None}
+portrait body []
